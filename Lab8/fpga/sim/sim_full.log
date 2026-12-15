@@ -1,0 +1,756 @@
+﻿
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_snap/xsim_script.tcl
+# xsim {tb_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+205000  LSM303_A: START
+1525000  LSM303_A: address 0x19 matched, WRITE
+2965000  LSM303_A: register pointer <= 0x27
+3245000  LSM303_A: START
+4565000  LSM303_A: address 0x19 matched,  READ
+4725000  LSM303_A: sending mem[0x27] = 0x0f
+6165000  LSM303_A: master NACK, releasing bus
+6285000  LSM303_A: STOP
+6365000  LSM303_A: START
+7685000  LSM303_A: address 0x19 matched, WRITE
+9125000  LSM303_A: register pointer <= 0xa8
+9405000  LSM303_A: START
+10725000  LSM303_A: address 0x19 matched,  READ
+10885000  LSM303_A: sending mem[0x28] = 0x10
+12325000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+13765000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+15205000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+16645000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+18085000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+19525000  LSM303_A: master NACK, releasing bus
+19645000  LSM303_A: STOP
+20285000  LSM303_A: START
+21605000  LSM303_A: address 0x19 matched, WRITE
+23045000  LSM303_A: register pointer <= 0x27
+23325000  LSM303_A: START
+24645000  LSM303_A: address 0x19 matched,  READ
+24805000  LSM303_A: sending mem[0x27] = 0x0f
+26245000  LSM303_A: master NACK, releasing bus
+26365000  LSM303_A: STOP
+26445000  LSM303_A: START
+27765000  LSM303_A: address 0x19 matched, WRITE
+29205000  LSM303_A: register pointer <= 0xa8
+29485000  LSM303_A: START
+30805000  LSM303_A: address 0x19 matched,  READ
+30965000  LSM303_A: sending mem[0x28] = 0x10
+32405000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+33845000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+35285000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+36725000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+38165000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+39605000  LSM303_A: master NACK, releasing bus
+39725000  LSM303_A: STOP
+40365000  LSM303_A: START
+41685000  LSM303_A: address 0x19 matched, WRITE
+43125000  LSM303_A: register pointer <= 0x27
+43405000  LSM303_A: START
+44725000  LSM303_A: address 0x19 matched,  READ
+44885000  LSM303_A: sending mem[0x27] = 0x0f
+46325000  LSM303_A: master NACK, releasing bus
+46445000  LSM303_A: STOP
+46525000  LSM303_A: START
+47845000  LSM303_A: address 0x19 matched, WRITE
+49285000  LSM303_A: register pointer <= 0xa8
+49565000  LSM303_A: START
+50885000  LSM303_A: address 0x19 matched,  READ
+51045000  LSM303_A: sending mem[0x28] = 0x10
+52485000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+53925000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+55365000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+56805000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+58245000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+59685000  LSM303_A: master NACK, releasing bus
+59805000  LSM303_A: STOP
+PASS  sampler pushed >= 3 samples into the FIFO
+PASS  sample word 2 carries the 0xA marker
+PASS  sample X/Y/Z = 0x0010 / 0x0020 / 0x3E80 (1, 2, 1000 mg)
+PASS  sample carries STATUS_REG_A = 0x0F
+PASS  timestamps increase
+PASS  no NACKs from the accelerometer
+60445000  LSM303_A: START
+61765000  LSM303_A: address 0x19 matched, WRITE
+63205000  LSM303_A: register pointer <= 0x27
+63485000  LSM303_A: START
+64805000  LSM303_A: address 0x19 matched,  READ
+64965000  LSM303_A: sending mem[0x27] = 0x00
+66405000  LSM303_A: master NACK, releasing bus
+66525000  LSM303_A: STOP
+67125000  LSM303_A: START
+68445000  LSM303_A: address 0x19 matched, WRITE
+69885000  LSM303_A: register pointer <= 0x27
+70165000  LSM303_A: START
+71485000  LSM303_A: address 0x19 matched,  READ
+71645000  LSM303_A: sending mem[0x27] = 0x00
+73085000  LSM303_A: master NACK, releasing bus
+73205000  LSM303_A: STOP
+73805000  LSM303_A: START
+75125000  LSM303_A: address 0x19 matched, WRITE
+76565000  LSM303_A: register pointer <= 0x27
+76845000  LSM303_A: START
+78165000  LSM303_A: address 0x19 matched,  READ
+78325000  LSM303_A: sending mem[0x27] = 0x00
+79765000  LSM303_A: master NACK, releasing bus
+79885000  LSM303_A: STOP
+80485000  LSM303_A: START
+81805000  LSM303_A: address 0x19 matched, WRITE
+83245000  LSM303_A: register pointer <= 0x27
+83525000  LSM303_A: START
+84845000  LSM303_A: address 0x19 matched,  READ
+85005000  LSM303_A: sending mem[0x27] = 0x00
+86445000  LSM303_A: master NACK, releasing bus
+86565000  LSM303_A: STOP
+87165000  LSM303_A: START
+88485000  LSM303_A: address 0x19 matched, WRITE
+89925000  LSM303_A: register pointer <= 0x27
+90205000  LSM303_A: START
+91525000  LSM303_A: address 0x19 matched,  READ
+91685000  LSM303_A: sending mem[0x27] = 0x00
+93125000  LSM303_A: master NACK, releasing bus
+93245000  LSM303_A: STOP
+93845000  LSM303_A: START
+95165000  LSM303_A: address 0x19 matched, WRITE
+96605000  LSM303_A: register pointer <= 0x27
+96885000  LSM303_A: START
+98205000  LSM303_A: address 0x19 matched,  READ
+98365000  LSM303_A: sending mem[0x27] = 0x00
+99805000  LSM303_A: master NACK, releasing bus
+99925000  LSM303_A: STOP
+100525000  LSM303_A: START
+101845000  LSM303_A: address 0x19 matched, WRITE
+103285000  LSM303_A: register pointer <= 0x27
+103565000  LSM303_A: START
+104885000  LSM303_A: address 0x19 matched,  READ
+105045000  LSM303_A: sending mem[0x27] = 0x00
+106485000  LSM303_A: master NACK, releasing bus
+106605000  LSM303_A: STOP
+107205000  LSM303_A: START
+108525000  LSM303_A: address 0x19 matched, WRITE
+109965000  LSM303_A: register pointer <= 0x27
+110245000  LSM303_A: START
+111565000  LSM303_A: address 0x19 matched,  READ
+111725000  LSM303_A: sending mem[0x27] = 0x00
+113165000  LSM303_A: master NACK, releasing bus
+113285000  LSM303_A: STOP
+113885000  LSM303_A: START
+115205000  LSM303_A: address 0x19 matched, WRITE
+116645000  LSM303_A: register pointer <= 0x27
+116925000  LSM303_A: START
+118245000  LSM303_A: address 0x19 matched,  READ
+118405000  LSM303_A: sending mem[0x27] = 0x00
+119845000  LSM303_A: master NACK, releasing bus
+119965000  LSM303_A: STOP
+120565000  LSM303_A: START
+121885000  LSM303_A: address 0x19 matched, WRITE
+123325000  LSM303_A: register pointer <= 0x27
+123605000  LSM303_A: START
+124925000  LSM303_A: address 0x19 matched,  READ
+125085000  LSM303_A: sending mem[0x27] = 0x00
+126525000  LSM303_A: master NACK, releasing bus
+126645000  LSM303_A: STOP
+127245000  LSM303_A: START
+128565000  LSM303_A: address 0x19 matched, WRITE
+130005000  LSM303_A: register pointer <= 0x27
+130285000  LSM303_A: START
+131605000  LSM303_A: address 0x19 matched,  READ
+131765000  LSM303_A: sending mem[0x27] = 0x00
+133205000  LSM303_A: master NACK, releasing bus
+133325000  LSM303_A: STOP
+133925000  LSM303_A: START
+135245000  LSM303_A: address 0x19 matched, WRITE
+136685000  LSM303_A: register pointer <= 0x27
+136965000  LSM303_A: START
+138285000  LSM303_A: address 0x19 matched,  READ
+138445000  LSM303_A: sending mem[0x27] = 0x00
+139885000  LSM303_A: master NACK, releasing bus
+140005000  LSM303_A: STOP
+140605000  LSM303_A: START
+141925000  LSM303_A: address 0x19 matched, WRITE
+143365000  LSM303_A: register pointer <= 0x27
+143645000  LSM303_A: START
+144965000  LSM303_A: address 0x19 matched,  READ
+145125000  LSM303_A: sending mem[0x27] = 0x00
+146565000  LSM303_A: master NACK, releasing bus
+146685000  LSM303_A: STOP
+147285000  LSM303_A: START
+148605000  LSM303_A: address 0x19 matched, WRITE
+PASS  STATUS without ZYXDA pushes nothing
+150045000  LSM303_A: register pointer <= 0x27
+150325000  LSM303_A: START
+151645000  LSM303_A: address 0x19 matched,  READ
+151805000  LSM303_A: sending mem[0x27] = 0x0f
+153245000  LSM303_A: master NACK, releasing bus
+153365000  LSM303_A: STOP
+153445000  LSM303_A: START
+154765000  LSM303_A: address 0x19 matched, WRITE
+156205000  LSM303_A: register pointer <= 0xa8
+156485000  LSM303_A: START
+157805000  LSM303_A: address 0x19 matched,  READ
+157965000  LSM303_A: sending mem[0x28] = 0x10
+159405000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+160845000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+162285000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+163725000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+165165000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+166605000  LSM303_A: master NACK, releasing bus
+166725000  LSM303_A: STOP
+167365000  LSM303_A: START
+168685000  LSM303_A: address 0x19 matched, WRITE
+170125000  LSM303_A: register pointer <= 0x27
+170405000  LSM303_A: START
+171725000  LSM303_A: address 0x19 matched,  READ
+171885000  LSM303_A: sending mem[0x27] = 0x0f
+173325000  LSM303_A: master NACK, releasing bus
+173445000  LSM303_A: STOP
+173525000  LSM303_A: START
+174845000  LSM303_A: address 0x19 matched, WRITE
+176285000  LSM303_A: register pointer <= 0xa8
+176565000  LSM303_A: START
+177885000  LSM303_A: address 0x19 matched,  READ
+178045000  LSM303_A: sending mem[0x28] = 0x10
+179485000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+180925000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+182365000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+183805000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+185245000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+186685000  LSM303_A: master NACK, releasing bus
+186805000  LSM303_A: STOP
+187445000  LSM303_A: START
+188765000  LSM303_A: address 0x19 matched, WRITE
+190205000  LSM303_A: register pointer <= 0x27
+190485000  LSM303_A: START
+191805000  LSM303_A: address 0x19 matched,  READ
+191965000  LSM303_A: sending mem[0x27] = 0x0f
+193405000  LSM303_A: master NACK, releasing bus
+193525000  LSM303_A: STOP
+PASS  N = 3 -> exactly 3 EN1 pulses
+PASS  each pulse is 30 % of the period (300 clocks)
+PASS  pulses sent = requested = 3
+PASS  EN1 held low after the last pulse
+PASS  DIR1 = requested direction
+PASS  samples kept arriving while the motor pulsed
+193605000  LSM303_A: START
+194925000  LSM303_A: address 0x19 matched, WRITE
+196365000  LSM303_A: register pointer <= 0xa8
+196645000  LSM303_A: START
+197965000  LSM303_A: address 0x19 matched,  READ
+198125000  LSM303_A: sending mem[0x28] = 0x10
+199565000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+201005000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+202445000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+203885000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+205325000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+206765000  LSM303_A: master NACK, releasing bus
+206885000  LSM303_A: STOP
+207525000  LSM303_A: START
+208845000  LSM303_A: address 0x19 matched, WRITE
+210285000  LSM303_A: register pointer <= 0x27
+210565000  LSM303_A: START
+211885000  LSM303_A: address 0x19 matched,  READ
+212045000  LSM303_A: sending mem[0x27] = 0x0f
+213485000  LSM303_A: master NACK, releasing bus
+213605000  LSM303_A: STOP
+213685000  LSM303_A: START
+215005000  LSM303_A: address 0x19 matched, WRITE
+PASS  100 % duty, N = 2 -> EN1 high for 2 periods
+PASS  DIR1 changed to 0
+PASS  DIR1 never changed while EN1 was high
+216445000  LSM303_A: register pointer <= 0xa8
+216725000  LSM303_A: START
+218045000  LSM303_A: address 0x19 matched,  READ
+218205000  LSM303_A: sending mem[0x28] = 0x10
+219645000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+221085000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+222525000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+223965000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+225405000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+226845000  LSM303_A: master NACK, releasing bus
+226965000  LSM303_A: STOP
+227605000  LSM303_A: START
+228925000  LSM303_A: address 0x19 matched, WRITE
+230365000  LSM303_A: register pointer <= 0x27
+230645000  LSM303_A: START
+231965000  LSM303_A: address 0x19 matched,  READ
+232125000  LSM303_A: sending mem[0x27] = 0x0f
+233565000  LSM303_A: master NACK, releasing bus
+233685000  LSM303_A: STOP
+233765000  LSM303_A: START
+235085000  LSM303_A: address 0x19 matched, WRITE
+236525000  LSM303_A: register pointer <= 0xa8
+236805000  LSM303_A: START
+238125000  LSM303_A: address 0x19 matched,  READ
+238285000  LSM303_A: sending mem[0x28] = 0x10
+239725000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+241165000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+242605000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+244045000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+245485000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+246925000  LSM303_A: master NACK, releasing bus
+247045000  LSM303_A: STOP
+247685000  LSM303_A: START
+249005000  LSM303_A: address 0x19 matched, WRITE
+250445000  LSM303_A: register pointer <= 0x27
+250725000  LSM303_A: START
+252045000  LSM303_A: address 0x19 matched,  READ
+252205000  LSM303_A: sending mem[0x27] = 0x0f
+PASS  trip -> EN1 low, not running (safe state)
+PASS  fault latched, code 1 (stall)
+PASS  fault log: 4 pulses sent at the trip
+PASS  fault log: timestamp recorded
+253645000  LSM303_A: master NACK, releasing bus
+253765000  LSM303_A: STOP
+253845000  LSM303_A: START
+255165000  LSM303_A: address 0x19 matched, WRITE
+256605000  LSM303_A: register pointer <= 0xa8
+256885000  LSM303_A: START
+258205000  LSM303_A: address 0x19 matched,  READ
+258365000  LSM303_A: sending mem[0x28] = 0x10
+259805000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+261245000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+262685000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+264125000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+265565000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+267005000  LSM303_A: master NACK, releasing bus
+267125000  LSM303_A: STOP
+267765000  LSM303_A: START
+269085000  LSM303_A: address 0x19 matched, WRITE
+270525000  LSM303_A: register pointer <= 0x27
+270805000  LSM303_A: START
+272125000  LSM303_A: address 0x19 matched,  READ
+272285000  LSM303_A: sending mem[0x27] = 0x0f
+273725000  LSM303_A: master NACK, releasing bus
+273845000  LSM303_A: STOP
+273925000  LSM303_A: START
+275245000  LSM303_A: address 0x19 matched, WRITE
+276685000  LSM303_A: register pointer <= 0xa8
+276965000  LSM303_A: START
+278285000  LSM303_A: address 0x19 matched,  READ
+278445000  LSM303_A: sending mem[0x28] = 0x10
+279885000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+281325000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+PASS  GO refused while the fault is latched
+PASS  clear fault
+282765000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+284205000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+285645000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+287085000  LSM303_A: master NACK, releasing bus
+287205000  LSM303_A: STOP
+287845000  LSM303_A: START
+PASS  after clear, a move runs again
+289165000  LSM303_A: address 0x19 matched, WRITE
+290605000  LSM303_A: register pointer <= 0x27
+290885000  LSM303_A: START
+292205000  LSM303_A: address 0x19 matched,  READ
+292365000  LSM303_A: sending mem[0x27] = 0x0f
+293805000  LSM303_A: master NACK, releasing bus
+293925000  LSM303_A: STOP
+294005000  LSM303_A: START
+295325000  LSM303_A: address 0x19 matched, WRITE
+296765000  LSM303_A: register pointer <= 0xa8
+297045000  LSM303_A: START
+298365000  LSM303_A: address 0x19 matched,  READ
+298525000  LSM303_A: sending mem[0x28] = 0x10
+299965000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+301405000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+302845000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+304285000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+305725000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+PASS  watchdog kicked -> motor keeps running
+307165000  LSM303_A: master NACK, releasing bus
+307285000  LSM303_A: STOP
+307925000  LSM303_A: START
+309245000  LSM303_A: address 0x19 matched, WRITE
+310685000  LSM303_A: register pointer <= 0x27
+310965000  LSM303_A: START
+312285000  LSM303_A: address 0x19 matched,  READ
+312445000  LSM303_A: sending mem[0x27] = 0x0f
+PASS  no kick for 5 ms -> watchdog stop, code 2
+313885000  LSM303_A: master NACK, releasing bus
+314005000  LSM303_A: STOP
+314085000  LSM303_A: START
+315405000  LSM303_A: address 0x19 matched, WRITE
+316845000  LSM303_A: register pointer <= 0xa8
+317125000  LSM303_A: START
+318445000  LSM303_A: address 0x19 matched,  READ
+318605000  LSM303_A: sending mem[0x28] = 0x10
+320045000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+321485000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+322925000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+324365000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+325805000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+327245000  LSM303_A: master NACK, releasing bus
+327365000  LSM303_A: STOP
+328005000  LSM303_A: START
+PASS  STOP -> EN1 low, no fault
+329325000  LSM303_A: address 0x19 matched, WRITE
+330765000  LSM303_A: register pointer <= 0x27
+331045000  LSM303_A: START
+332365000  LSM303_A: address 0x19 matched,  READ
+332525000  LSM303_A: sending mem[0x27] = 0x0f
+333965000  LSM303_A: master NACK, releasing bus
+334085000  LSM303_A: STOP
+334165000  LSM303_A: START
+335485000  LSM303_A: address 0x19 matched, WRITE
+336925000  LSM303_A: register pointer <= 0xa8
+337205000  LSM303_A: START
+338525000  LSM303_A: address 0x19 matched,  READ
+338685000  LSM303_A: sending mem[0x28] = 0x10
+340125000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+341565000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+343005000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+344445000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+345885000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+347325000  LSM303_A: master NACK, releasing bus
+347445000  LSM303_A: STOP
+348085000  LSM303_A: START
+349405000  LSM303_A: address 0x19 matched, WRITE
+350845000  LSM303_A: register pointer <= 0x27
+351125000  LSM303_A: START
+352445000  LSM303_A: address 0x19 matched,  READ
+352605000  LSM303_A: sending mem[0x27] = 0x0f
+354045000  LSM303_A: master NACK, releasing bus
+354165000  LSM303_A: STOP
+354245000  LSM303_A: START
+355565000  LSM303_A: address 0x19 matched, WRITE
+357005000  LSM303_A: register pointer <= 0xa8
+357285000  LSM303_A: START
+358605000  LSM303_A: address 0x19 matched,  READ
+358765000  LSM303_A: sending mem[0x28] = 0x10
+360205000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+361645000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+363085000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+364525000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+365965000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+367405000  LSM303_A: master NACK, releasing bus
+367525000  LSM303_A: STOP
+368165000  LSM303_A: START
+369485000  LSM303_A: address 0x19 matched, WRITE
+370925000  LSM303_A: register pointer <= 0x27
+371205000  LSM303_A: START
+372525000  LSM303_A: address 0x19 matched,  READ
+372685000  LSM303_A: sending mem[0x27] = 0x0f
+374125000  LSM303_A: master NACK, releasing bus
+374245000  LSM303_A: STOP
+374325000  LSM303_A: START
+375645000  LSM303_A: address 0x19 matched, WRITE
+377085000  LSM303_A: register pointer <= 0xa8
+377365000  LSM303_A: START
+378685000  LSM303_A: address 0x19 matched,  READ
+378845000  LSM303_A: sending mem[0x28] = 0x10
+380285000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+381725000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+383165000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+384605000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+386045000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+387485000  LSM303_A: master NACK, releasing bus
+387605000  LSM303_A: STOP
+388245000  LSM303_A: START
+389565000  LSM303_A: address 0x19 matched, WRITE
+391005000  LSM303_A: register pointer <= 0x27
+391285000  LSM303_A: START
+392605000  LSM303_A: address 0x19 matched,  READ
+392765000  LSM303_A: sending mem[0x27] = 0x0f
+394205000  LSM303_A: master NACK, releasing bus
+394325000  LSM303_A: STOP
+394405000  LSM303_A: START
+395725000  LSM303_A: address 0x19 matched, WRITE
+397165000  LSM303_A: register pointer <= 0xa8
+397445000  LSM303_A: START
+398765000  LSM303_A: address 0x19 matched,  READ
+398925000  LSM303_A: sending mem[0x28] = 0x10
+400365000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+401805000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+403245000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+404685000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+406125000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+407565000  LSM303_A: master NACK, releasing bus
+407685000  LSM303_A: STOP
+408325000  LSM303_A: START
+409645000  LSM303_A: address 0x19 matched, WRITE
+411085000  LSM303_A: register pointer <= 0x27
+411365000  LSM303_A: START
+412685000  LSM303_A: address 0x19 matched,  READ
+412845000  LSM303_A: sending mem[0x27] = 0x0f
+414285000  LSM303_A: master NACK, releasing bus
+414405000  LSM303_A: STOP
+414485000  LSM303_A: START
+415805000  LSM303_A: address 0x19 matched, WRITE
+417245000  LSM303_A: register pointer <= 0xa8
+417525000  LSM303_A: START
+418845000  LSM303_A: address 0x19 matched,  READ
+419005000  LSM303_A: sending mem[0x28] = 0x10
+420445000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+421885000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+423325000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+424765000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+426205000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+427645000  LSM303_A: master NACK, releasing bus
+427765000  LSM303_A: STOP
+428405000  LSM303_A: START
+429725000  LSM303_A: address 0x19 matched, WRITE
+431165000  LSM303_A: register pointer <= 0x27
+431445000  LSM303_A: START
+432765000  LSM303_A: address 0x19 matched,  READ
+432925000  LSM303_A: sending mem[0x27] = 0x0f
+434365000  LSM303_A: master NACK, releasing bus
+434485000  LSM303_A: STOP
+434565000  LSM303_A: START
+435885000  LSM303_A: address 0x19 matched, WRITE
+437325000  LSM303_A: register pointer <= 0xa8
+437605000  LSM303_A: START
+438925000  LSM303_A: address 0x19 matched,  READ
+439085000  LSM303_A: sending mem[0x28] = 0x10
+440525000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+441965000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+443405000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+444845000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+446285000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+447725000  LSM303_A: master NACK, releasing bus
+447845000  LSM303_A: STOP
+448485000  LSM303_A: START
+449805000  LSM303_A: address 0x19 matched, WRITE
+451245000  LSM303_A: register pointer <= 0x27
+451525000  LSM303_A: START
+452845000  LSM303_A: address 0x19 matched,  READ
+453005000  LSM303_A: sending mem[0x27] = 0x0f
+454445000  LSM303_A: master NACK, releasing bus
+454565000  LSM303_A: STOP
+454645000  LSM303_A: START
+455965000  LSM303_A: address 0x19 matched, WRITE
+457405000  LSM303_A: register pointer <= 0xa8
+457685000  LSM303_A: START
+459005000  LSM303_A: address 0x19 matched,  READ
+459165000  LSM303_A: sending mem[0x28] = 0x10
+460605000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+462045000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+463485000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+464925000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+466365000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+467805000  LSM303_A: master NACK, releasing bus
+467925000  LSM303_A: STOP
+468565000  LSM303_A: START
+469885000  LSM303_A: address 0x19 matched, WRITE
+471325000  LSM303_A: register pointer <= 0x27
+471605000  LSM303_A: START
+472925000  LSM303_A: address 0x19 matched,  READ
+473085000  LSM303_A: sending mem[0x27] = 0x0f
+474525000  LSM303_A: master NACK, releasing bus
+474645000  LSM303_A: STOP
+474725000  LSM303_A: START
+476045000  LSM303_A: address 0x19 matched, WRITE
+477485000  LSM303_A: register pointer <= 0xa8
+477765000  LSM303_A: START
+479085000  LSM303_A: address 0x19 matched,  READ
+479245000  LSM303_A: sending mem[0x28] = 0x10
+480685000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+482125000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+483565000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+485005000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+486445000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+487885000  LSM303_A: master NACK, releasing bus
+488005000  LSM303_A: STOP
+488645000  LSM303_A: START
+489965000  LSM303_A: address 0x19 matched, WRITE
+491405000  LSM303_A: register pointer <= 0x27
+491685000  LSM303_A: START
+493005000  LSM303_A: address 0x19 matched,  READ
+493165000  LSM303_A: sending mem[0x27] = 0x0f
+494605000  LSM303_A: master NACK, releasing bus
+494725000  LSM303_A: STOP
+494805000  LSM303_A: START
+496125000  LSM303_A: address 0x19 matched, WRITE
+497565000  LSM303_A: register pointer <= 0xa8
+497845000  LSM303_A: START
+499165000  LSM303_A: address 0x19 matched,  READ
+499325000  LSM303_A: sending mem[0x28] = 0x10
+500765000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+502205000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+503645000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+505085000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+506525000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+507965000  LSM303_A: master NACK, releasing bus
+508085000  LSM303_A: STOP
+508725000  LSM303_A: START
+510045000  LSM303_A: address 0x19 matched, WRITE
+511485000  LSM303_A: register pointer <= 0x27
+511765000  LSM303_A: START
+513085000  LSM303_A: address 0x19 matched,  READ
+513245000  LSM303_A: sending mem[0x27] = 0x0f
+514685000  LSM303_A: master NACK, releasing bus
+514805000  LSM303_A: STOP
+514885000  LSM303_A: START
+516205000  LSM303_A: address 0x19 matched, WRITE
+517645000  LSM303_A: register pointer <= 0xa8
+517925000  LSM303_A: START
+519245000  LSM303_A: address 0x19 matched,  READ
+519405000  LSM303_A: sending mem[0x28] = 0x10
+520845000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+522285000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+523725000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+525165000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+526605000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+528045000  LSM303_A: master NACK, releasing bus
+528165000  LSM303_A: STOP
+528805000  LSM303_A: START
+530125000  LSM303_A: address 0x19 matched, WRITE
+531565000  LSM303_A: register pointer <= 0x27
+531845000  LSM303_A: START
+533165000  LSM303_A: address 0x19 matched,  READ
+533325000  LSM303_A: sending mem[0x27] = 0x0f
+534765000  LSM303_A: master NACK, releasing bus
+534885000  LSM303_A: STOP
+534965000  LSM303_A: START
+536285000  LSM303_A: address 0x19 matched, WRITE
+537725000  LSM303_A: register pointer <= 0xa8
+538005000  LSM303_A: START
+539325000  LSM303_A: address 0x19 matched,  READ
+539485000  LSM303_A: sending mem[0x28] = 0x10
+540925000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+542365000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+543805000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+545245000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+546685000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+548125000  LSM303_A: master NACK, releasing bus
+548245000  LSM303_A: STOP
+548885000  LSM303_A: START
+550205000  LSM303_A: address 0x19 matched, WRITE
+551645000  LSM303_A: register pointer <= 0x27
+551925000  LSM303_A: START
+553245000  LSM303_A: address 0x19 matched,  READ
+553405000  LSM303_A: sending mem[0x27] = 0x0f
+554845000  LSM303_A: master NACK, releasing bus
+554965000  LSM303_A: STOP
+555045000  LSM303_A: START
+556365000  LSM303_A: address 0x19 matched, WRITE
+557805000  LSM303_A: register pointer <= 0xa8
+558085000  LSM303_A: START
+559405000  LSM303_A: address 0x19 matched,  READ
+559565000  LSM303_A: sending mem[0x28] = 0x10
+561005000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+562445000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+563885000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+565325000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+566765000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+568205000  LSM303_A: master NACK, releasing bus
+568325000  LSM303_A: STOP
+568965000  LSM303_A: START
+570285000  LSM303_A: address 0x19 matched, WRITE
+571725000  LSM303_A: register pointer <= 0x27
+572005000  LSM303_A: START
+573325000  LSM303_A: address 0x19 matched,  READ
+573485000  LSM303_A: sending mem[0x27] = 0x0f
+574925000  LSM303_A: master NACK, releasing bus
+575045000  LSM303_A: STOP
+575125000  LSM303_A: START
+576445000  LSM303_A: address 0x19 matched, WRITE
+577885000  LSM303_A: register pointer <= 0xa8
+578165000  LSM303_A: START
+579485000  LSM303_A: address 0x19 matched,  READ
+579645000  LSM303_A: sending mem[0x28] = 0x10
+581085000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+582525000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+583965000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+585405000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+586845000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+588285000  LSM303_A: master NACK, releasing bus
+588405000  LSM303_A: STOP
+589045000  LSM303_A: START
+590365000  LSM303_A: address 0x19 matched, WRITE
+591805000  LSM303_A: register pointer <= 0x27
+592085000  LSM303_A: START
+593405000  LSM303_A: address 0x19 matched,  READ
+593565000  LSM303_A: sending mem[0x27] = 0x0f
+595005000  LSM303_A: master NACK, releasing bus
+595125000  LSM303_A: STOP
+595205000  LSM303_A: START
+596525000  LSM303_A: address 0x19 matched, WRITE
+597965000  LSM303_A: register pointer <= 0xa8
+598245000  LSM303_A: START
+599565000  LSM303_A: address 0x19 matched,  READ
+599725000  LSM303_A: sending mem[0x28] = 0x10
+601165000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+602605000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+604045000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+605485000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+606925000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+608365000  LSM303_A: master NACK, releasing bus
+608485000  LSM303_A: STOP
+609125000  LSM303_A: START
+610445000  LSM303_A: address 0x19 matched, WRITE
+611885000  LSM303_A: register pointer <= 0x27
+612165000  LSM303_A: START
+613485000  LSM303_A: address 0x19 matched,  READ
+613645000  LSM303_A: sending mem[0x27] = 0x0f
+615085000  LSM303_A: master NACK, releasing bus
+615205000  LSM303_A: STOP
+615285000  LSM303_A: START
+616605000  LSM303_A: address 0x19 matched, WRITE
+618045000  LSM303_A: register pointer <= 0xa8
+618325000  LSM303_A: START
+619645000  LSM303_A: address 0x19 matched,  READ
+619805000  LSM303_A: sending mem[0x28] = 0x10
+621245000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+622685000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+624125000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+625565000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+627005000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+628445000  LSM303_A: master NACK, releasing bus
+628565000  LSM303_A: STOP
+629205000  LSM303_A: START
+630525000  LSM303_A: address 0x19 matched, WRITE
+631965000  LSM303_A: register pointer <= 0x27
+632245000  LSM303_A: START
+633565000  LSM303_A: address 0x19 matched,  READ
+633725000  LSM303_A: sending mem[0x27] = 0x0f
+635165000  LSM303_A: master NACK, releasing bus
+635285000  LSM303_A: STOP
+635365000  LSM303_A: START
+636685000  LSM303_A: address 0x19 matched, WRITE
+638125000  LSM303_A: register pointer <= 0xa8
+638405000  LSM303_A: START
+639725000  LSM303_A: address 0x19 matched,  READ
+639885000  LSM303_A: sending mem[0x28] = 0x10
+641325000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+642765000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+644205000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+645645000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+647085000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+648525000  LSM303_A: master NACK, releasing bus
+648645000  LSM303_A: STOP
+649285000  LSM303_A: START
+650605000  LSM303_A: address 0x19 matched, WRITE
+652045000  LSM303_A: register pointer <= 0x27
+652325000  LSM303_A: START
+653645000  LSM303_A: address 0x19 matched,  READ
+653805000  LSM303_A: sending mem[0x27] = 0x0f
+655245000  LSM303_A: master NACK, releasing bus
+655365000  LSM303_A: STOP
+655445000  LSM303_A: START
+656765000  LSM303_A: address 0x19 matched, WRITE
+658205000  LSM303_A: register pointer <= 0xa8
+658485000  LSM303_A: START
+659805000  LSM303_A: address 0x19 matched,  READ
+659965000  LSM303_A: sending mem[0x28] = 0x10
+661405000  LSM303_A: master ACK, sending mem[0x29] = 0x00
+662845000  LSM303_A: master ACK, sending mem[0x2a] = 0x20
+664285000  LSM303_A: master ACK, sending mem[0x2b] = 0x00
+665725000  LSM303_A: master ACK, sending mem[0x2c] = 0x80
+667165000  LSM303_A: master ACK, sending mem[0x2d] = 0x3e
+668605000  LSM303_A: master NACK, releasing bus
+668725000  LSM303_A: STOP
+PASS  FIFO full: count <= 64 and whole samples only
+669325000  LSM303_A: START
+PASS  every sample read back after overflow is aligned
+ALL CHECKS PASSED
+$finish called at time : 670010 ns : File "U:/ece437/Lab8/fpga/sim/tb_lab8_core.v" Line 216
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov  3 15:17:33 2026...

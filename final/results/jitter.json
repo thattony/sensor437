@@ -1,0 +1,12 @@
+{
+ "frames": 2129,
+ "valid": 2129,
+ "fps": 425.66501310895245,
+ "target_mean_px": 570.1247059384166,
+ "target_sd_px": 2.3013008396621055,
+ "target_p2p_px": 8.960580825596708,
+ "ref_sd_px": null,
+ "axis": "x",
+ "exp_ms": 1.0,
+ "thr": 158
+}

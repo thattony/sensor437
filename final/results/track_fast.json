@@ -1,0 +1,24 @@
+{
+ "name": "fast",
+ "seconds": 29.998894400021527,
+ "frames_evaluated": 12207,
+ "valid": 11059,
+ "lost_fraction": 0.09404440075366594,
+ "rms_px": 43.249966785415104,
+ "p95_abs_px": 77.36331306680232,
+ "mean_px": 5.581562432104022,
+ "frames_processed_fps": 406.91499617370033,
+ "sensor_fps": 487.49709598430445,
+ "controller_updates": 9232,
+ "controller_update_hz": 307.74467475019264,
+ "motor_records": 9232,
+ "marks": [],
+ "axis": "x",
+ "travel_limited_frames": 0,
+ "gains": {
+  "kp": 0.002,
+  "deadband": 6.0,
+  "min_duty": 0.22,
+  "max_duty": 0.45
+ }
+}

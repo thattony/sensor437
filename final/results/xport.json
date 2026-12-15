@@ -1,0 +1,14 @@
+{
+ "correlation": 0.9996372915493587,
+ "alternatives": {
+  "LVDS as decoded (Fig. 19 layout)": 0.9996372915493587,
+  "rows of each pair swapped": 0.9918357417568391,
+  "left and right halves swapped": 0.39860179289182324,
+  "Out2 and Out3 swapped": 0.70153719001317,
+  "shifted one column": 0.9916753867166415
+ },
+ "gain_lvds_per_parallel": 6.771050539668428,
+ "offset": 96.282776346064,
+ "residual_rms_dn": 22.012129339547624,
+ "region": "rows 2..485, columns 2..645"
+}

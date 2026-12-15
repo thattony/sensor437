@@ -1,0 +1,249 @@
+{
+ "terms": {
+  "stationary centroid jitter (sd)": 2.3013008396621055,
+  "actuator: smallest reliable step (mean |displacement|)": 10.871926501346175,
+  "actuator: spread of that step (sd)": 2.0125214164971337,
+  "reversal: lost displacement (same - reversal, mean |px|)": -5.130765618962043,
+  "reversal: extra onset delay (ms, not px)": -0.04835177669552948,
+  "lag slow: latency x image speed (45 px/s x 28.5 ms)": 1.2838260670528425,
+  "lag fast: latency x image speed (35 px/s x 28.5 ms)": 1.001442240415556
+ },
+ "trials": {
+  "stationary": {
+   "name": "stationary",
+   "seconds": 29.998608299996704,
+   "frames_evaluated": 12683,
+   "valid": 12683,
+   "lost_fraction": 0.0,
+   "rms_px": 3.324761873231178,
+   "p95_abs_px": 3.107774645088108,
+   "mean_px": 3.1450024623889656,
+   "frames_processed_fps": 422.78627972222944,
+   "sensor_fps": 487.5253223371377,
+   "controller_updates": 625,
+   "controller_update_hz": 20.83429983650504,
+   "motor_records": 625,
+   "marks": [],
+   "axis": "x",
+   "travel_limited_frames": 0,
+   "gains": {
+    "kp": 0.0008,
+    "deadband": 6.0,
+    "min_duty": 0.22,
+    "max_duty": 0.3
+   }
+  },
+  "slow": {
+   "name": "slow",
+   "seconds": 29.99978509999346,
+   "frames_evaluated": 12062,
+   "valid": 12062,
+   "lost_fraction": 0.0,
+   "rms_px": 25.263308351013205,
+   "p95_abs_px": 51.68280163354097,
+   "mean_px": 5.192771972197187,
+   "frames_processed_fps": 402.0695468249414,
+   "sensor_fps": 487.5272588495896,
+   "controller_updates": 9728,
+   "controller_update_hz": 324.2689895135989,
+   "motor_records": 9728,
+   "marks": [],
+   "axis": "x",
+   "travel_limited_frames": 0,
+   "gains": {
+    "kp": 0.002,
+    "deadband": 6.0,
+    "min_duty": 0.22,
+    "max_duty": 0.45
+   }
+  },
+  "fast": {
+   "name": "fast",
+   "seconds": 29.998894400021527,
+   "frames_evaluated": 12207,
+   "valid": 11059,
+   "lost_fraction": 0.09404440075366594,
+   "rms_px": 43.249966785415104,
+   "p95_abs_px": 77.36331306680232,
+   "mean_px": 5.581562432104022,
+   "frames_processed_fps": 406.91499617370033,
+   "sensor_fps": 487.49709598430445,
+   "controller_updates": 9232,
+   "controller_update_hz": 307.74467475019264,
+   "motor_records": 9232,
+   "marks": [],
+   "axis": "x",
+   "travel_limited_frames": 0,
+   "gains": {
+    "kp": 0.002,
+    "deadband": 6.0,
+    "min_duty": 0.22,
+    "max_duty": 0.45
+   }
+  }
+ },
+ "latency": {
+  "events": [
+   {
+    "T1_s": 7.815466914682539,
+    "frame_to_cmd_ms": 8.031934523809525,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 9.917886974206349,
+    "frame_to_cmd_ms": 6.6818849206349205,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22075702075702075
+   },
+   {
+    "T1_s": 11.234727906746032,
+    "frame_to_cmd_ms": 6.58719246031746,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 14.610909146825398,
+    "frame_to_cmd_ms": 5.155615079365079,
+    "cmd_to_motion_ms": null,
+    "duty": 0.2205128205128205
+   },
+   {
+    "T1_s": 18.817814702380954,
+    "frame_to_cmd_ms": 5.557519841269841,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 32.10925963293651,
+    "frame_to_cmd_ms": 5.889593253968254,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 34.845473234126985,
+    "frame_to_cmd_ms": 4.257232142857142,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 35.88129202380952,
+    "frame_to_cmd_ms": 5.919702380952381,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22026862026862026
+   },
+   {
+    "T1_s": 37.90167700396825,
+    "frame_to_cmd_ms": 6.265138888888889,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 38.97648387896825,
+    "frame_to_cmd_ms": 5.6570535714285715,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22026862026862026
+   },
+   {
+    "T1_s": 42.25212879960318,
+    "frame_to_cmd_ms": 5.318353174603175,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 44.39147764880953,
+    "frame_to_cmd_ms": 6.369642857142858,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 45.33500819444444,
+    "frame_to_cmd_ms": 5.520228174603174,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 47.6363874702381,
+    "frame_to_cmd_ms": 5.161974206349207,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 49.31626652777778,
+    "frame_to_cmd_ms": 6.946388888888889,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22026862026862026
+   },
+   {
+    "T1_s": 52.153003789682536,
+    "frame_to_cmd_ms": 5.771448412698413,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 53.93544161706349,
+    "frame_to_cmd_ms": 5.830496031746032,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 56.677814255952384,
+    "frame_to_cmd_ms": 6.086001984126985,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22026862026862026
+   },
+   {
+    "T1_s": 58.76999278769841,
+    "frame_to_cmd_ms": 4.787519841269842,
+    "cmd_to_motion_ms": null,
+    "duty": 0.22002442002442002
+   },
+   {
+    "T1_s": 59.89197494047619,
+    "frame_to_cmd_ms": 6.42610119047619,
+    "cmd_to_motion_ms": null,
+    "duty": 0.2205128205128205
+   }
+  ],
+  "n": 20,
+  "n_cmd_to_motion": 44,
+  "cmd_to_motion_source": "actuator bursts with the light standing still (44 trials with detected motion, threshold 1.0 px)",
+  "frame_to_cmd_ms_mean": 5.911051091269842,
+  "frame_to_cmd_ms_sd": 0.8304176795204927,
+  "frame_to_cmd_ms_range": [
+   4.257232142857142,
+   8.031934523809525
+  ],
+  "cmd_to_motion_ms_mean": 22.59313537157287,
+  "cmd_to_motion_ms_sd": 4.098733755457495,
+  "cmd_to_motion_ms_range": [
+   13.803015873015873,
+   34.99968253968254
+  ],
+  "total_ms_mean": 28.50418646284271,
+  "total_ms_sd": 4.18201051177384,
+  "timestamp_resolution_ns": 9.920634920634921,
+  "frame_period_ms": 2.051160714285714,
+  "motion_threshold_px": 1.0,
+  "event_rule": "motor starts after >= 0.4 s without drive",
+  "alignment": "frames: frame-end marker (id 6) matched to the frame trailer sequence number; command: motor record (id 7) timestamp = clock edge the new EN/DIR reached the output flops, its tag = the sequence number of the frame it was computed from; all on the okClk counter (9.92 ns)"
+ },
+ "speed": {
+  "slow": {
+   "name": "slow",
+   "frames": 6557,
+   "valid": 6557,
+   "speed_median_px_s": 45.039912601133295,
+   "speed_p95_px_s": 126.33163122989113,
+   "range_px": 130.7847100617234
+  },
+  "fast": {
+   "name": "fast",
+   "frames": 6558,
+   "valid": 6558,
+   "speed_median_px_s": 35.1331633941214,
+   "speed_p95_px_s": 91.78059994464647,
+   "range_px": 70.15515566702061
+  }
+ }
+}

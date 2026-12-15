@@ -1,0 +1,64 @@
+
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_part2/xsim_script.tcl
+# xsim {tb_part2} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+TB: PASS every record has a known id and the right payload length
+TB: PASS sequence numbers per id without gaps
+TB: PASS no NACK, FSM error, LATE or drop flag on any record
+TB: PASS every payload equals the slave's registers in order (8-byte reads, auto-increment)
+TB: id 0: 1 records (too few in 200 ms for a rate)
+TB: PASS id 0 polled at the enable edge
+TB: id 1: 3 records (too few in 200 ms for a rate)
+TB: PASS id 1 polled at the enable edge
+TB: id 2: 16 records, 75.005 Hz from the timestamps (target 75.000 Hz, 0.006 %)
+TB: PASS id 2 rate within 0.5 % of its period table entry
+TB: id 3: 10 records, 50.003 Hz from the timestamps (target 50.000 Hz, 0.006 %)
+TB: PASS id 3 rate within 0.5 % of its period table entry
+TB: id 4: 44 records, 220.014 Hz from the timestamps (target 220.000 Hz, 0.006 %)
+TB: PASS id 4 rate within 0.5 % of its period table entry
+TB: id 5: 81 records, 400.026 Hz from the timestamps (target 400.000 Hz, 0.006 %)
+TB: PASS id 5 rate within 0.5 % of its period table entry
+TB: PASS one frame marker per frame (2.405 ms frames for ~203 ms)
+TB: PASS frame markers carry frames seen, trailer seq, rows, streamed
+TB: PASS no dropped records, no FIFO overflow
+TB: PASS no missed polls
+TB: temperature override 10.0 ms: 6 records, 100.01 Hz
+TB: PASS temperature sensor polled at 100 Hz by override (the value repeats; the bench shows why)
+TB: PASS 100 Hz run: no gaps, no flags
+TB: PASS disarmed: EN stays low whatever the command says
+TB: EN duty measured 25.00 % for 25 %
+TB: PASS EN duty = commanded duty
+TB: PASS DIR followed the reversal
+TB: PASS DIR never changed while EN was high
+TB: PASS still driving after a refresh inside the watchdog
+TB: PASS watchdog stopped the motor 2 ms after the last command
+TB: PASS burst at 100 %: EN high
+TB: PASS burst over after 5.0 ms
+TB: PASS disarm drops EN at once
+TB: 8 motor records
+TB:   motor record 0: t = 25726028, duty 1024, flags 00000001, tag 0202
+TB:   motor record 1: t = 25786534, duty 2048, flags 01000011, tag 0303
+TB:   motor record 2: t = 25806694, duty 2048, flags 00000011, tag 0404
+TB:   motor record 3: t = 26008295, duty 0, flags 00010010, tag 0404
+TB:   motor record 4: t = 26159517, duty 4095, flags 00000111, tag 0505
+TB:   motor record 5: t = 26663518, duty 0, flags 00001110, tag 0505
+TB:   motor record 6: t = 26764356, duty 2048, flags 00000011, tag 0606
+TB:   motor record 7: t = 26784517, duty 0, flags 00100010, tag 0606
+TB: PASS one record per applied command and per stop (8)
+TB: PASS reversal record: tag echoed, 'waited for the direction change' set
+TB: PASS reversal applied one dead time after the command
+TB: PASS watchdog stop record
+TB: PASS burst end record 5.0 ms (504,000 cycles) after its start
+TB: PASS disarm stop record
+TB: finished (Part 2), 0 failure(s)  ->  RESULT: ALL PASS
+$finish called at time : 267902396640 ps : File "U:/ece437/final/sim/tb_part2.v" Line 315
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:53 . Memory (MB): peak = 239.016 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 11424 KB (Peak: 11424 KB), Simulation CPU Usage: 113140 ms
+INFO: [Common 17-206] Exiting xsim at Tue Dec 15 13:56:19 2026...

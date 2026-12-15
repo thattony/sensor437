@@ -1,0 +1,17 @@
+{
+ "supply_v": 6.0,
+ "supply_a": 1.5,
+ "axis": "x",
+ "exp": 1.0,
+ "pmod_ch2": false,
+ "thr": 167,
+ "ref_rows": null,
+ "target_rows": "0:488",
+ "supply_res": "ASRL4::INSTR",
+ "sign": 1,
+ "min_duty": 0.22,
+ "max_duty": 0.45,
+ "step_px_at_min_duty": 3.820420210042414,
+ "step_burst_ms": 20.0,
+ "kp": 0.002
+}

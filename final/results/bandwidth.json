@@ -1,0 +1,66 @@
+{
+ "single_frame_read": {
+  "bytes": 475136,
+  "ms_mean": 1.5358775557132858,
+  "ms_sd": 0.03324124337710856,
+  "mb_s": 309.3579942180608,
+  "frames": 98
+ },
+ "stream": {
+  "seconds": 5.053541100001894,
+  "frames": 2464,
+  "mb_s": 231.6662872296737,
+  "fps": 487.57889789381085,
+  "sensor_fps": 478.90426703701934,
+  "dropped": 0,
+  "frames_per_call": 32,
+  "exposure_ms": 1.0
+ },
+ "sustained_mb_s_used": 309.3579942180608,
+ "formats": [
+  {
+   "format": "16-bit words (uint16 per pixel)",
+   "bytes_per_pixel": 2.0,
+   "frame_bytes": 632448,
+   "mb_s_at_350fps": 221.3568,
+   "fraction_of_link_at_350": 0.7155360589905093,
+   "mb_s_at_sensor_rate": 302.8820458790288,
+   "fraction_of_link_at_sensor_rate": 0.9790664910554494,
+   "max_fps_on_link": 488.84695182617315,
+   "keeps_all_12_bits": true
+  },
+  {
+   "format": "packed 12-bit (2 pixels / 3 bytes) - used",
+   "bytes_per_pixel": 1.5,
+   "frame_bytes": 474336,
+   "mb_s_at_350fps": 166.0176,
+   "fraction_of_link_at_350": 0.5366520442428819,
+   "mb_s_at_sensor_rate": 227.1615344092716,
+   "fraction_of_link_at_sensor_rate": 0.7342998682915871,
+   "max_fps_on_link": 651.0935694581358,
+   "keeps_all_12_bits": true
+  },
+  {
+   "format": "packed 10-bit (4 pixels / 5 bytes)",
+   "bytes_per_pixel": 1.25,
+   "frame_bytes": 395280,
+   "mb_s_at_350fps": 138.348,
+   "fraction_of_link_at_350": 0.44721003686906835,
+   "mb_s_at_sensor_rate": 189.301278674393,
+   "fraction_of_link_at_sensor_rate": 0.6119165569096559,
+   "max_fps_on_link": 780.6393184200904,
+   "keeps_all_12_bits": false
+  },
+  {
+   "format": "8-bit (top 8 bits)",
+   "bytes_per_pixel": 1.0,
+   "frame_bytes": 316224,
+   "mb_s_at_350fps": 110.6784,
+   "fraction_of_link_at_350": 0.35776802949525466,
+   "mb_s_at_sensor_rate": 151.4410229395144,
+   "fraction_of_link_at_sensor_rate": 0.4895332455277247,
+   "max_fps_on_link": 977.6939036523463,
+   "keeps_all_12_bits": false
+  }
+ ]
+}

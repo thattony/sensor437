@@ -1,0 +1,24 @@
+{
+ "name": "latency",
+ "seconds": 59.99972959997831,
+ "frames_evaluated": 24694,
+ "valid": 24694,
+ "lost_fraction": 0.0,
+ "rms_px": 12.125203831821663,
+ "p95_abs_px": 26.858137320647337,
+ "mean_px": 0.8265431811988636,
+ "frames_processed_fps": 411.5685214689522,
+ "sensor_fps": 487.53302279988026,
+ "controller_updates": 9380,
+ "controller_update_hz": 156.33403787878723,
+ "motor_records": 9380,
+ "marks": [],
+ "axis": "x",
+ "travel_limited_frames": 0,
+ "gains": {
+  "kp": 0.002,
+  "deadband": 6.0,
+  "min_duty": 0.22,
+  "max_duty": 0.45
+ }
+}

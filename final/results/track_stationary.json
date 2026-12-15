@@ -1,0 +1,24 @@
+{
+ "name": "stationary",
+ "seconds": 29.998608299996704,
+ "frames_evaluated": 12683,
+ "valid": 12683,
+ "lost_fraction": 0.0,
+ "rms_px": 3.324761873231178,
+ "p95_abs_px": 3.107774645088108,
+ "mean_px": 3.1450024623889656,
+ "frames_processed_fps": 422.78627972222944,
+ "sensor_fps": 487.5253223371377,
+ "controller_updates": 625,
+ "controller_update_hz": 20.83429983650504,
+ "motor_records": 625,
+ "marks": [],
+ "axis": "x",
+ "travel_limited_frames": 0,
+ "gains": {
+  "kp": 0.0008,
+  "deadband": 6.0,
+  "min_duty": 0.22,
+  "max_duty": 0.3
+ }
+}

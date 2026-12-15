@@ -1,0 +1,24 @@
+{
+ "name": "slow",
+ "seconds": 29.99978509999346,
+ "frames_evaluated": 12062,
+ "valid": 12062,
+ "lost_fraction": 0.0,
+ "rms_px": 25.263308351013205,
+ "p95_abs_px": 51.68280163354097,
+ "mean_px": 5.192771972197187,
+ "frames_processed_fps": 402.0695468249414,
+ "sensor_fps": 487.5272588495896,
+ "controller_updates": 9728,
+ "controller_update_hz": 324.2689895135989,
+ "motor_records": 9728,
+ "marks": [],
+ "axis": "x",
+ "travel_limited_frames": 0,
+ "gains": {
+  "kp": 0.002,
+  "deadband": 6.0,
+  "min_duty": 0.22,
+  "max_duty": 0.45
+ }
+}

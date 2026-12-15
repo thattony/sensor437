@@ -1,0 +1,484 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "U:/ece437/midterm/SensorBoard_I2C/hdl/midterm_p1_i2c.v" into library work
+INFO: [VRFC 10-311] analyzing module I2C_Transmit
+INFO: [VRFC 10-2263] Analyzing Verilog file "U:/ece437/midterm/SensorBoard_I2C/sim/i2c_slave_model.v" into library work
+INFO: [VRFC 10-311] analyzing module i2c_slave_model
+INFO: [VRFC 10-2263] Analyzing Verilog file "U:/ece437/midterm/SensorBoard_I2C/sim/tb_i2c_transmit.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_i2c_transmit
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -debug typical -top tb_i2c_transmit -snapshot tb_snap 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.i2c_slave_model(NAME="ADT7420")
+Compiling module work.i2c_slave_model(NAME="LSM303_A",...
+Compiling module work.I2C_Transmit
+Compiling module work.tb_i2c_transmit
+Built simulation snapshot tb_snap
+
+****** xsim v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_snap/xsim_script.tcl
+# xsim {tb_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+0  BUS: STOP (after 0 bytes)
+94000  TB: PASS idle after reset: busy=0 done=0 State=0, lines released
+---- frame 1: 0x90 (ADT7420 write address) ----
+5054000  ADT7420: START
+5054000  LSM303_A: START
+5054000  BUS: START (after 0 bytes)
+87549000  ADT7420: address 0x48 matched, WRITE
+87549000  LSM303_A: address 0x48 ignored (mine is 0x19)
+92549000  BUS: byte 0x90, 9th clock ACK
+105048000  ADT7420: STOP
+105048000  LSM303_A: STOP
+105048000  BUS: STOP (after 1 bytes)
+105068000  TB: done. byte 0x90 -> ACK_bit=0 error_bit=0  (10578 cycles = 104 us)
+105068000  TB: PASS frame 1: ADT7420 ACKed (ACK_bit = 0)
+105068000  TB: PASS frame 1: error_bit = 0
+105068000  TB: PASS frame 1: STOP seen
+105068000  TB: PASS frame 1: transaction time 100..110 us (41 ticks x 2.5 us)
+105068000  TB: PASS frame 1: busy = 0, State back to 0, lines released
+---- frame 2: 0x92 (address 0x49, no device) ----
+110048000  ADT7420: START
+110048000  LSM303_A: START
+110048000  BUS: START (after 0 bytes)
+192542000  ADT7420: address 0x49 ignored (mine is 0x48)
+192542000  LSM303_A: address 0x49 ignored (mine is 0x19)
+197542000  BUS: byte 0x92, 9th clock NACK
+210041000  ADT7420: STOP
+210041000  LSM303_A: STOP
+210041000  BUS: STOP (after 1 bytes)
+210061000  TB: done. byte 0x92 -> ACK_bit=1 error_bit=0  (10580 cycles = 104 us)
+210061000  TB: PASS frame 2: NACK (ACK_bit = 1)
+210061000  TB: PASS frame 2: error_bit still 0 (a NACK is not an FSM fault)
+---- frame 3: 0x32 (LSM303 accel write address) ----
+215041000  ADT7420: START
+215041000  LSM303_A: START
+215041000  BUS: START (after 0 bytes)
+297536000  ADT7420: address 0x19 ignored (mine is 0x48)
+297536000  LSM303_A: address 0x19 matched, WRITE
+302535000  BUS: byte 0x32, 9th clock ACK
+315034000  ADT7420: STOP
+315034000  LSM303_A: STOP
+315034000  BUS: STOP (after 1 bytes)
+315054000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (10580 cycles = 104 us)
+315054000  TB: PASS frame 3: LSM303 accel ACKed
+---- frame 3b: read register 0x0B (M2 steps 1-3) ----
+320034000  ADT7420: START
+320034000  LSM303_A: START
+320034000  BUS: START (after 0 bytes)
+402529000  ADT7420: address 0x48 matched, WRITE
+402529000  LSM303_A: address 0x48 ignored (mine is 0x19)
+407528000  BUS: byte 0x90, 9th clock ACK
+492523000  ADT7420: register pointer <= 0x0b
+492523000  LSM303_A: address 0x05 ignored (mine is 0x19)
+497523000  BUS: byte 0x0b, 9th clock ACK
+510022000  ADT7420: START
+510022000  LSM303_A: START
+510022000  BUS: repeated START (after 2 bytes)
+592517000  ADT7420: address 0x48 matched,  READ
+592517000  LSM303_A: address 0x48 ignored (mine is 0x19)
+597516000  BUS: byte 0x91, 9th clock ACK
+602516000  ADT7420: sending mem[0x0b] = 0xcb
+682511000  LSM303_A: address 0x65 ignored (mine is 0x19)
+687511000  BUS: byte 0xcb, 9th clock NACK
+692510000  ADT7420: master NACK, releasing bus
+700010000  ADT7420: STOP
+700010000  LSM303_A: STOP
+700010000  BUS: STOP (after 4 bytes)
+700030000  TB: done. byte 0x90 -> ACK_bit=0 error_bit=0  (38804 cycles = 384 us)
+700030000  TB: PASS 3b: exactly 4 bytes on the bus
+700030000  TB: PASS 3b: bus byte 1 = 0x90, ACKed
+700030000  TB: PASS 3b: bus byte 2 = 0x0B, ACKed
+700030000  TB: PASS 3b: FSM sampled pointer ACK (ACK_ptr = 0)
+700030000  TB: PASS 3b: 2 STARTs: START before byte 1, repeated START after byte 2
+700030000  TB: PASS 3b: bus byte 3 = 0x91, ACKed; slave took it as a READ (rw = 1)
+700030000  TB: PASS 3b: FSM sampled read-address ACK (ACK_rd = 0), ACK_bit = 0
+700030000  TB: PASS 3b: data byte on the bus = 0xCB
+700030000  TB: PASS 3b: master NACKed the data byte (9th clock high)
+700030000  TB: PASS 3b: rx_data[7:0] (-> result1[7:0]) = 0xCB
+700030000  TB: PASS  released SDA after the NACK (not transmitting, not pulling SDA)
+700030000  TB: PASS 3b: exactly 1 STOP, after byte 4 (none between 0x0B and 0x91)
+700030000  TB: PASS it = 0, busy = 0, State back to 0, lines released, SDA wire high
+700030000  TB: PASS 3b: time 380..395 us (153 ticks x 2.5 us)
+---- frame 3c: read register 0x00 (data MSB = 0, must not hang) ----
+705009000  ADT7420: START
+705009000  LSM303_A: START
+705009000  BUS: START (after 0 bytes)
+787504000  ADT7420: address 0x48 matched, WRITE
+787504000  LSM303_A: address 0x48 ignored (mine is 0x19)
+792504000  BUS: byte 0x90, 9th clock ACK
+877498000  ADT7420: register pointer <= 0x00
+877498000  LSM303_A: address 0x00 ignored (mine is 0x19)
+882498000  BUS: byte 0x00, 9th clock ACK
+894997000  ADT7420: START
+894997000  LSM303_A: START
+894997000  BUS: repeated START (after 2 bytes)
+977492000  ADT7420: address 0x48 matched,  READ
+977492000  LSM303_A: address 0x48 ignored (mine is 0x19)
+982492000  BUS: byte 0x91, 9th clock ACK
+987491000  ADT7420: sending mem[0x00] = 0x0c
+1067486000  LSM303_A: address 0x06 ignored (mine is 0x19)
+1072486000  BUS: byte 0x0c, 9th clock NACK
+1077486000  ADT7420: master NACK, releasing bus
+1084985000  ADT7420: STOP
+1084985000  LSM303_A: STOP
+1084985000  BUS: STOP (after 4 bytes)
+1085005000  TB: done. byte 0x90 -> ACK_bit=0 error_bit=0  (38804 cycles = 384 us)
+1085005000  TB: PASS 3c: rx_data = 0x0C, data byte NACKed, 1 STOP after byte 4
+1085005000  TB: PASS : State back to 0, SDA wire high (no hang), slave pointer = 0x00
+---- frame 3d: read register 0x0B from absent device 0x49 (Gate 4) ----
+1089985000  ADT7420: START
+1089985000  LSM303_A: START
+1089985000  BUS: START (after 0 bytes)
+1172480000  ADT7420: address 0x49 ignored (mine is 0x48)
+1172480000  LSM303_A: address 0x49 ignored (mine is 0x19)
+1177479000  BUS: byte 0x92, 9th clock NACK
+1262474000  ADT7420: address 0x05 ignored (mine is 0x48)
+1262474000  LSM303_A: address 0x05 ignored (mine is 0x19)
+1267473000  BUS: byte 0x0b, 9th clock NACK
+1279973000  ADT7420: START
+1279973000  LSM303_A: START
+1279973000  BUS: repeated START (after 2 bytes)
+1362467000  ADT7420: address 0x49 ignored (mine is 0x48)
+1362467000  LSM303_A: address 0x49 ignored (mine is 0x19)
+1367467000  BUS: byte 0x93, 9th clock NACK
+1452462000  ADT7420: address 0x7f ignored (mine is 0x48)
+1452462000  LSM303_A: address 0x7f ignored (mine is 0x19)
+1457461000  BUS: byte 0xff, 9th clock NACK
+1469960000  ADT7420: STOP
+1469960000  LSM303_A: STOP
+1469960000  BUS: STOP (after 4 bytes)
+1469980000  TB: done. byte 0x92 -> ACK_bit=1 error_bit=0  (38804 cycles = 384 us)
+1469980000  TB: PASS 3d: first byte 0x92 NACKed on the bus
+1469980000  TB: PASS 3d: top-level error = 1 (ACK_bit = 1), error_bit = 0
+1469980000  TB: PASS 3d: done = 1, busy = 0, State = 0
+1469980000  TB: PASS 3d: SCL/SDA released, both wires high, STOP seen
+---- 5a: write CTRL_REG1_A (0x20) <= 0x57 ----
+1474960000  ADT7420: START
+1474960000  LSM303_A: START
+1474960000  BUS: START (after 0 bytes)
+1557455000  ADT7420: address 0x19 ignored (mine is 0x48)
+1557455000  LSM303_A: address 0x19 matched, WRITE
+1562455000  BUS: byte 0x32, 9th clock ACK
+1647449000  ADT7420: address 0x10 ignored (mine is 0x48)
+1647449000  LSM303_A: register pointer <= 0x20
+1652449000  BUS: byte 0x20, 9th clock ACK
+1737443000  ADT7420: address 0x2b ignored (mine is 0x48)
+1737443000  LSM303_A: write mem[0x20] <= 0x57
+1742443000  BUS: byte 0x57, 9th clock ACK
+1754942000  ADT7420: STOP
+1754942000  LSM303_A: STOP
+1754942000  BUS: STOP (after 3 bytes)
+1754962000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (28724 cycles = 284 us)
+1754962000  TB: PASS 5a: bus = 0x32 A, 0x20 A, 0x57 A (3 bytes, all ACKed)
+1754962000  TB: PASS 5a: one START, no repeated START, one STOP after byte 3
+1754962000  TB: PASS 5a: slave register 0x20 = 0x57, ACK_bit = 0, ACK_wr = 0
+1754962000  TB: PASS 5a: State 0, lines released
+---- 5b: read CTRL_REG1_A back (1 byte) ----
+1759942000  ADT7420: START
+1759942000  LSM303_A: START
+1759942000  BUS: START (after 0 bytes)
+1842437000  ADT7420: address 0x19 ignored (mine is 0x48)
+1842437000  LSM303_A: address 0x19 matched, WRITE
+1847436000  BUS: byte 0x32, 9th clock ACK
+1932431000  ADT7420: address 0x10 ignored (mine is 0x48)
+1932431000  LSM303_A: register pointer <= 0x20
+1937431000  BUS: byte 0x20, 9th clock ACK
+1949930000  ADT7420: START
+1949930000  LSM303_A: START
+1949930000  BUS: repeated START (after 2 bytes)
+2032424000  ADT7420: address 0x19 ignored (mine is 0x48)
+2032424000  LSM303_A: address 0x19 matched,  READ
+2037424000  BUS: byte 0x33, 9th clock ACK
+2042424000  LSM303_A: sending mem[0x20] = 0x57
+2122419000  ADT7420: address 0x2b ignored (mine is 0x48)
+2127418000  BUS: byte 0x57, 9th clock NACK
+2132418000  LSM303_A: master NACK, releasing bus
+2139918000  ADT7420: STOP
+2139918000  LSM303_A: STOP
+2139918000  BUS: STOP (after 4 bytes)
+2139937000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (38804 cycles = 384 us)
+2139937000  TB: PASS 5b: rx_data = 0x57, single data byte NACKed
+2139937000  TB: PASS 5b: exactly one marker pulse per read
+---- 5c: 6-byte burst from SUB 0xA8 (OUT_X_L_A, auto-increment) ----
+2144917000  ADT7420: START
+2144917000  LSM303_A: START
+2144917000  BUS: START (after 0 bytes)
+2227412000  ADT7420: address 0x19 ignored (mine is 0x48)
+2227412000  LSM303_A: address 0x19 matched, WRITE
+2232412000  BUS: byte 0x32, 9th clock ACK
+2317406000  ADT7420: address 0x54 ignored (mine is 0x48)
+2317406000  LSM303_A: register pointer <= 0xa8
+2322406000  BUS: byte 0xa8, 9th clock ACK
+2334905000  ADT7420: START
+2334905000  LSM303_A: START
+2334905000  BUS: repeated START (after 2 bytes)
+2417400000  ADT7420: address 0x19 ignored (mine is 0x48)
+2417400000  LSM303_A: address 0x19 matched,  READ
+2422400000  BUS: byte 0x33, 9th clock ACK
+2427399000  LSM303_A: sending mem[0x28] = 0x10
+2507394000  ADT7420: address 0x08 ignored (mine is 0x48)
+2512394000  BUS: byte 0x10, 9th clock ACK
+2517393000  LSM303_A: master ACK, sending mem[0x29] = 0x20
+2597388000  ADT7420: address 0x10 ignored (mine is 0x48)
+2602388000  BUS: byte 0x20, 9th clock ACK
+2607388000  LSM303_A: master ACK, sending mem[0x2a] = 0x30
+2687383000  ADT7420: address 0x18 ignored (mine is 0x48)
+2692382000  BUS: byte 0x30, 9th clock ACK
+2697382000  LSM303_A: master ACK, sending mem[0x2b] = 0x40
+2777377000  ADT7420: address 0x20 ignored (mine is 0x48)
+2782376000  BUS: byte 0x40, 9th clock ACK
+2787376000  LSM303_A: master ACK, sending mem[0x2c] = 0x50
+2867371000  ADT7420: address 0x28 ignored (mine is 0x48)
+2872371000  BUS: byte 0x50, 9th clock ACK
+2877370000  LSM303_A: master ACK, sending mem[0x2d] = 0xc0
+2957365000  ADT7420: address 0x60 ignored (mine is 0x48)
+2962365000  BUS: byte 0xc0, 9th clock NACK
+2967365000  LSM303_A: master NACK, releasing bus
+2974864000  ADT7420: STOP
+2974864000  LSM303_A: STOP
+2974864000  BUS: STOP (after 9 bytes)
+2974884000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (84164 cycles = 833 us)
+2974884000  TB: PASS 5c: rx_data = C0 50 40 30 20 10 (bytes 0x28..0x2D in order)
+2974884000  TB: PASS 5c: 9 bytes on the bus, data 1-5 master-ACKed, data 6 NACKed
+2974884000  TB: PASS 5c: 2 STARTs (S, Sr after byte 2), 1 STOP after byte 9
+2974884000  TB: PASS 5c: State 0, SDA released, slave released
+2974884000  TB: 5c 6-byte burst = 84164 cycles = 833 us
+---- 5d: SAME burst with SUB(7) cleared (0x28) - deliberate fault ----
+2979864000  ADT7420: START
+2979864000  LSM303_A: START
+2979864000  BUS: START (after 0 bytes)
+3062359000  ADT7420: address 0x19 ignored (mine is 0x48)
+3062359000  LSM303_A: address 0x19 matched, WRITE
+3067358000  BUS: byte 0x32, 9th clock ACK
+3152353000  ADT7420: address 0x14 ignored (mine is 0x48)
+3152353000  LSM303_A: register pointer <= 0x28
+3157352000  BUS: byte 0x28, 9th clock ACK
+3169852000  ADT7420: START
+3169852000  LSM303_A: START
+3169852000  BUS: repeated START (after 2 bytes)
+3252346000  ADT7420: address 0x19 ignored (mine is 0x48)
+3252346000  LSM303_A: address 0x19 matched,  READ
+3257346000  BUS: byte 0x33, 9th clock ACK
+3262346000  LSM303_A: sending mem[0x28] = 0x10
+3342341000  ADT7420: address 0x08 ignored (mine is 0x48)
+3347340000  BUS: byte 0x10, 9th clock ACK
+3352340000  LSM303_A: master ACK, sending mem[0x28] = 0x10
+3432335000  ADT7420: address 0x08 ignored (mine is 0x48)
+3437335000  BUS: byte 0x10, 9th clock ACK
+3442334000  LSM303_A: master ACK, sending mem[0x28] = 0x10
+3522329000  ADT7420: address 0x08 ignored (mine is 0x48)
+3527329000  BUS: byte 0x10, 9th clock ACK
+3532328000  LSM303_A: master ACK, sending mem[0x28] = 0x10
+3612323000  ADT7420: address 0x08 ignored (mine is 0x48)
+3617323000  BUS: byte 0x10, 9th clock ACK
+3622323000  LSM303_A: master ACK, sending mem[0x28] = 0x10
+3702318000  ADT7420: address 0x08 ignored (mine is 0x48)
+3707317000  BUS: byte 0x10, 9th clock ACK
+3712317000  LSM303_A: master ACK, sending mem[0x28] = 0x10
+3792312000  ADT7420: address 0x08 ignored (mine is 0x48)
+3797312000  BUS: byte 0x10, 9th clock NACK
+3802311000  LSM303_A: master NACK, releasing bus
+3809811000  ADT7420: STOP
+3809811000  LSM303_A: STOP
+3809811000  BUS: STOP (after 9 bytes)
+3809831000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (84164 cycles = 833 us)
+3809831000  TB: PASS 5d: every byte = OUT_X_L_A (0x10): pointer never advanced
+---- 5e: 7-byte burst from SUB 0xA7 (STATUS_REG_A + XYZ) ----
+3814810000  ADT7420: START
+3814810000  LSM303_A: START
+3814810000  BUS: START (after 0 bytes)
+3897305000  ADT7420: address 0x19 ignored (mine is 0x48)
+3897305000  LSM303_A: address 0x19 matched, WRITE
+3902305000  BUS: byte 0x32, 9th clock ACK
+3987299000  ADT7420: address 0x53 ignored (mine is 0x48)
+3987299000  LSM303_A: register pointer <= 0xa7
+3992299000  BUS: byte 0xa7, 9th clock ACK
+4004798000  ADT7420: START
+4004798000  LSM303_A: START
+4004798000  BUS: repeated START (after 2 bytes)
+4087293000  ADT7420: address 0x19 ignored (mine is 0x48)
+4087293000  LSM303_A: address 0x19 matched,  READ
+4092293000  BUS: byte 0x33, 9th clock ACK
+4097292000  LSM303_A: sending mem[0x27] = 0x0f
+4177287000  ADT7420: address 0x07 ignored (mine is 0x48)
+4182287000  BUS: byte 0x0f, 9th clock ACK
+4187287000  LSM303_A: master ACK, sending mem[0x28] = 0x10
+4267281000  ADT7420: address 0x08 ignored (mine is 0x48)
+4272281000  BUS: byte 0x10, 9th clock ACK
+4277281000  LSM303_A: master ACK, sending mem[0x29] = 0x20
+4357276000  ADT7420: address 0x10 ignored (mine is 0x48)
+4362275000  BUS: byte 0x20, 9th clock ACK
+4367275000  LSM303_A: master ACK, sending mem[0x2a] = 0x30
+4447270000  ADT7420: address 0x18 ignored (mine is 0x48)
+4452270000  BUS: byte 0x30, 9th clock ACK
+4457269000  LSM303_A: master ACK, sending mem[0x2b] = 0x40
+4537264000  ADT7420: address 0x20 ignored (mine is 0x48)
+4542264000  BUS: byte 0x40, 9th clock ACK
+4547264000  LSM303_A: master ACK, sending mem[0x2c] = 0x50
+4627258000  ADT7420: address 0x28 ignored (mine is 0x48)
+4632258000  BUS: byte 0x50, 9th clock ACK
+4637258000  LSM303_A: master ACK, sending mem[0x2d] = 0xc0
+4717253000  ADT7420: address 0x60 ignored (mine is 0x48)
+4722252000  BUS: byte 0xc0, 9th clock NACK
+4727252000  LSM303_A: master NACK, releasing bus
+4734752000  ADT7420: STOP
+4734752000  LSM303_A: STOP
+4734752000  BUS: STOP (after 10 bytes)
+4734771000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (93236 cycles = 923 us)
+4734771000  TB: PASS 5e: rx_data = C0 50 40 30 20 10 0F
+4734771000  TB: 5e 7-byte burst = 93236 cycles = 923 us
+---- 5f: 8-byte burst from 0xA7 (maximum) ----
+4739751000  ADT7420: START
+4739751000  LSM303_A: START
+4739751000  BUS: START (after 0 bytes)
+4822246000  ADT7420: address 0x19 ignored (mine is 0x48)
+4822246000  LSM303_A: address 0x19 matched, WRITE
+4827246000  BUS: byte 0x32, 9th clock ACK
+4912240000  ADT7420: address 0x53 ignored (mine is 0x48)
+4912240000  LSM303_A: register pointer <= 0xa7
+4917240000  BUS: byte 0xa7, 9th clock ACK
+4929739000  ADT7420: START
+4929739000  LSM303_A: START
+4929739000  BUS: repeated START (after 2 bytes)
+5012234000  ADT7420: address 0x19 ignored (mine is 0x48)
+5012234000  LSM303_A: address 0x19 matched,  READ
+5017233000  BUS: byte 0x33, 9th clock ACK
+5022233000  LSM303_A: sending mem[0x27] = 0x0f
+5102228000  ADT7420: address 0x07 ignored (mine is 0x48)
+5107228000  BUS: byte 0x0f, 9th clock ACK
+5112227000  LSM303_A: master ACK, sending mem[0x28] = 0x10
+5192222000  ADT7420: address 0x08 ignored (mine is 0x48)
+5197222000  BUS: byte 0x10, 9th clock ACK
+5202222000  LSM303_A: master ACK, sending mem[0x29] = 0x20
+5282216000  ADT7420: address 0x10 ignored (mine is 0x48)
+5287216000  BUS: byte 0x20, 9th clock ACK
+5292216000  LSM303_A: master ACK, sending mem[0x2a] = 0x30
+5372211000  ADT7420: address 0x18 ignored (mine is 0x48)
+5377210000  BUS: byte 0x30, 9th clock ACK
+5382210000  LSM303_A: master ACK, sending mem[0x2b] = 0x40
+5462205000  ADT7420: address 0x20 ignored (mine is 0x48)
+5467205000  BUS: byte 0x40, 9th clock ACK
+5472204000  LSM303_A: master ACK, sending mem[0x2c] = 0x50
+5552199000  ADT7420: address 0x28 ignored (mine is 0x48)
+5557199000  BUS: byte 0x50, 9th clock ACK
+5562199000  LSM303_A: master ACK, sending mem[0x2d] = 0xc0
+5642193000  ADT7420: address 0x60 ignored (mine is 0x48)
+5647193000  BUS: byte 0xc0, 9th clock ACK
+5652193000  LSM303_A: master ACK, sending mem[0x2e] = 0x00
+5732188000  ADT7420: address 0x00 ignored (mine is 0x48)
+5737187000  BUS: byte 0x00, 9th clock NACK
+5742187000  LSM303_A: master NACK, releasing bus
+5749687000  ADT7420: STOP
+5749687000  LSM303_A: STOP
+5749687000  BUS: STOP (after 11 bytes)
+5749706000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (102308 cycles = 1012 us)
+5749706000  TB: PASS 5f: rx_data = 00 C0 50 40 30 20 10 0F (byte 7 = reg 0x2E)
+---- 5g: 6-byte burst at tick divide 63 (400 kHz) ----
+5750936000  ADT7420: START
+5750936000  LSM303_A: START
+5750936000  BUS: START (after 0 bytes)
+5771560000  ADT7420: address 0x19 ignored (mine is 0x48)
+5771560000  LSM303_A: address 0x19 matched, WRITE
+5772810000  BUS: byte 0x32, 9th clock ACK
+5794059000  ADT7420: address 0x54 ignored (mine is 0x48)
+5794059000  LSM303_A: register pointer <= 0xa8
+5795309000  BUS: byte 0xa8, 9th clock ACK
+5798433000  ADT7420: START
+5798433000  LSM303_A: START
+5798433000  BUS: repeated START (after 2 bytes)
+5819057000  ADT7420: address 0x19 ignored (mine is 0x48)
+5819057000  LSM303_A: address 0x19 matched,  READ
+5820307000  BUS: byte 0x33, 9th clock ACK
+5821557000  LSM303_A: sending mem[0x28] = 0x10
+5841556000  ADT7420: address 0x08 ignored (mine is 0x48)
+5842806000  BUS: byte 0x10, 9th clock ACK
+5844056000  LSM303_A: master ACK, sending mem[0x29] = 0x20
+5864054000  ADT7420: address 0x10 ignored (mine is 0x48)
+5865304000  BUS: byte 0x20, 9th clock ACK
+5866554000  LSM303_A: master ACK, sending mem[0x2a] = 0x30
+5886553000  ADT7420: address 0x18 ignored (mine is 0x48)
+5887803000  BUS: byte 0x30, 9th clock ACK
+5889053000  LSM303_A: master ACK, sending mem[0x2b] = 0x40
+5909051000  ADT7420: address 0x20 ignored (mine is 0x48)
+5910301000  BUS: byte 0x40, 9th clock ACK
+5911551000  LSM303_A: master ACK, sending mem[0x2c] = 0x50
+5931550000  ADT7420: address 0x28 ignored (mine is 0x48)
+5932800000  BUS: byte 0x50, 9th clock ACK
+5934050000  LSM303_A: master ACK, sending mem[0x2d] = 0xc0
+5954048000  ADT7420: address 0x60 ignored (mine is 0x48)
+5955298000  BUS: byte 0xc0, 9th clock NACK
+5956548000  LSM303_A: master NACK, releasing bus
+5958423000  ADT7420: STOP
+5958423000  LSM303_A: STOP
+5958423000  BUS: STOP (after 9 bytes)
+5958443000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (21038 cycles = 208 us)
+5958443000  TB: PASS 5g: same data at 400 kHz
+5958443000  TB: PASS 5g: about 4x faster than 5c (cycles < 25000)
+5958443000  TB: 5g 6-byte burst at 400 kHz = 21038 cycles = 208 us
+---- 5h: next transaction is back at the default 100 kHz ----
+5963423000  ADT7420: START
+5963423000  LSM303_A: START
+5963423000  BUS: START (after 0 bytes)
+6045918000  ADT7420: address 0x19 ignored (mine is 0x48)
+6045918000  LSM303_A: address 0x19 matched, WRITE
+6050917000  BUS: byte 0x32, 9th clock ACK
+6135912000  ADT7420: address 0x54 ignored (mine is 0x48)
+6135912000  LSM303_A: register pointer <= 0xa8
+6140912000  BUS: byte 0xa8, 9th clock ACK
+6153411000  ADT7420: START
+6153411000  LSM303_A: START
+6153411000  BUS: repeated START (after 2 bytes)
+6235905000  ADT7420: address 0x19 ignored (mine is 0x48)
+6235905000  LSM303_A: address 0x19 matched,  READ
+6240905000  BUS: byte 0x33, 9th clock ACK
+6245905000  LSM303_A: sending mem[0x28] = 0x10
+6325900000  ADT7420: address 0x08 ignored (mine is 0x48)
+6330899000  BUS: byte 0x10, 9th clock ACK
+6335899000  LSM303_A: master ACK, sending mem[0x29] = 0x20
+6415894000  ADT7420: address 0x10 ignored (mine is 0x48)
+6420894000  BUS: byte 0x20, 9th clock ACK
+6425893000  LSM303_A: master ACK, sending mem[0x2a] = 0x30
+6505888000  ADT7420: address 0x18 ignored (mine is 0x48)
+6510888000  BUS: byte 0x30, 9th clock ACK
+6515888000  LSM303_A: master ACK, sending mem[0x2b] = 0x40
+6595882000  ADT7420: address 0x20 ignored (mine is 0x48)
+6600882000  BUS: byte 0x40, 9th clock ACK
+6605882000  LSM303_A: master ACK, sending mem[0x2c] = 0x50
+6685877000  ADT7420: address 0x28 ignored (mine is 0x48)
+6690876000  BUS: byte 0x50, 9th clock ACK
+6695876000  LSM303_A: master ACK, sending mem[0x2d] = 0xc0
+6775871000  ADT7420: address 0x60 ignored (mine is 0x48)
+6780871000  BUS: byte 0xc0, 9th clock NACK
+6785870000  LSM303_A: master NACK, releasing bus
+6793370000  ADT7420: STOP
+6793370000  LSM303_A: STOP
+6793370000  BUS: STOP (after 9 bytes)
+6793390000  TB: done. byte 0x32 -> ACK_bit=0 error_bit=0  (84164 cycles = 833 us)
+6793390000  TB: PASS 5h: default divide restored (cycles > 80000)
+---- frame 4: 0x91 (ADT7420 READ address) - demonstration ----
+6798369000  ADT7420: START
+6798369000  LSM303_A: START
+6798369000  BUS: START (after 0 bytes)
+6880864000  ADT7420: address 0x48 matched,  READ
+6880864000  LSM303_A: address 0x48 ignored (mine is 0x19)
+6885864000  BUS: byte 0x91, 9th clock ACK
+6890864000  ADT7420: sending mem[0x00] = 0x0c
+6898383000  TB: done. byte 0x91 -> ACK_bit=0 error_bit=0  (10580 cycles = 104 us)
+6898383000  TB: PASS frame 4: ADT7420 ACKed the read address
+6898383000  TB: PASS frame 4: param3[0] = 0 path reads nothing (rx_data = 0)
+6898383000  TB: NOTE frame 4: no STOP - the slave holds SDA low (data bit 7 = 0) after the ACK; SDA wire = 0. A read must clock the byte out and NACK it (Figure 17).
+6898482000  TB: finished, 0 failure(s)  ->  RESULT: ALL PASS
+$finish called at time : 6898482080 ps : File "U:/ece437/midterm/SensorBoard_I2C/sim/tb_i2c_transmit.v" Line 304
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Oct 19 22:31:01 2026...

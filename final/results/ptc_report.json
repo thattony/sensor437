@@ -1,0 +1,305 @@
+{
+ "roi": "rows 194..293, columns 274..373 (100 x 100, centre)",
+ "points": [
+  {
+   "exposure_ms": 0.008124999999999999,
+   "mean_dn": 205.13535,
+   "signal_dn": 47.00229999999999,
+   "temporal_noise_dn": 5.582602037834374,
+   "temporal_noise_raw_dn": 8.288062801101352,
+   "b_over_a_brightness_pct": 9.993765764732853,
+   "spatial_spread_dn": 24.11489903311851,
+   "variance_dn2": 31.16544551283251,
+   "snr": 8.419425150038693
+  },
+  {
+   "exposure_ms": 0.12999999999999998,
+   "mean_dn": 327.11015,
+   "signal_dn": 168.97709999999998,
+   "temporal_noise_dn": 7.927199101953539,
+   "temporal_noise_raw_dn": 14.107782361342267,
+   "b_over_a_brightness_pct": 1.236944381643168,
+   "spatial_spread_dn": 23.87051616487377,
+   "variance_dn2": 62.84048560201299,
+   "snr": 21.316116553494677
+  },
+  {
+   "exposure_ms": 0.300625,
+   "mean_dn": 498.51195,
+   "signal_dn": 340.37890000000004,
+   "temporal_noise_dn": 10.251401859221307,
+   "temporal_noise_raw_dn": 12.320193204450977,
+   "b_over_a_brightness_pct": -2.1656292351315276,
+   "spatial_spread_dn": 26.479236812972914,
+   "variance_dn2": 105.09124007924606,
+   "snr": 33.20315647306554
+  },
+  {
+   "exposure_ms": 0.511875,
+   "mean_dn": 709.78745,
+   "signal_dn": 551.6544,
+   "temporal_noise_dn": 12.302511175509592,
+   "temporal_noise_raw_dn": 13.080674936523726,
+   "b_over_a_brightness_pct": 4.452184908926737,
+   "spatial_spread_dn": 34.13508015952943,
+   "variance_dn2": 151.3517812235384,
+   "snr": 44.84079649512284
+  },
+  {
+   "exposure_ms": 0.8612500000000001,
+   "mean_dn": 1063.67965,
+   "signal_dn": 905.5466,
+   "temporal_noise_dn": 16.12430709875146,
+   "temporal_noise_raw_dn": 16.14203046692082,
+   "b_over_a_brightness_pct": 3.269642425289998,
+   "spatial_spread_dn": 44.349342169613976,
+   "variance_dn2": 259.99327941484665,
+   "snr": 56.16034192688618
+  },
+  {
+   "exposure_ms": 1.28375,
+   "mean_dn": 1465.0153,
+   "signal_dn": 1306.88225,
+   "temporal_noise_dn": 17.84203087786003,
+   "temporal_noise_raw_dn": 18.144012340714497,
+   "b_over_a_brightness_pct": -1.1799743504488647,
+   "spatial_spread_dn": 64.13681677406511,
+   "variance_dn2": 318.33806584651074,
+   "snr": 73.24739313290256
+  },
+  {
+   "exposure_ms": 1.714375,
+   "mean_dn": 1909.7262,
+   "signal_dn": 1751.5931500000002,
+   "temporal_noise_dn": 21.386150790833998,
+   "temporal_noise_raw_dn": 23.094971760536964,
+   "b_over_a_brightness_pct": 1.1990761004494033,
+   "spatial_spread_dn": 89.10244600211601,
+   "variance_dn2": 457.3674456482896,
+   "snr": 81.90315158306677
+  },
+  {
+   "exposure_ms": 2.145,
+   "mean_dn": 2303.14545,
+   "signal_dn": 2145.0124,
+   "temporal_noise_dn": 23.484408945976977,
+   "temporal_noise_raw_dn": 23.825640364007004,
+   "b_over_a_brightness_pct": 1.4054774720163143,
+   "spatial_spread_dn": 89.64418229476748,
+   "variance_dn2": 551.5174635418834,
+   "snr": 91.33772133394287
+  },
+  {
+   "exposure_ms": 2.5756249999999996,
+   "mean_dn": 2690.8613,
+   "signal_dn": 2532.72825,
+   "temporal_noise_dn": 24.668781996301398,
+   "temporal_noise_raw_dn": 25.135407551499934,
+   "b_over_a_brightness_pct": 0.08908922128243457,
+   "spatial_spread_dn": 109.17082651656531,
+   "variance_dn2": 608.548805181044,
+   "snr": 102.66936772069789
+  },
+  {
+   "exposure_ms": 3.0062499999999996,
+   "mean_dn": 3095.9665,
+   "signal_dn": 2937.83345,
+   "temporal_noise_dn": 24.495937455513577,
+   "temporal_noise_raw_dn": 25.68993770914986,
+   "b_over_a_brightness_pct": 0.5619487887767116,
+   "spatial_spread_dn": 122.51979912548828,
+   "variance_dn2": 600.050951824433,
+   "snr": 119.93145619902572
+  },
+  {
+   "exposure_ms": 3.42875,
+   "mean_dn": 3447.09495,
+   "signal_dn": 3288.9619000000002,
+   "temporal_noise_dn": 24.9310543173896,
+   "temporal_noise_raw_dn": 25.078714013980065,
+   "b_over_a_brightness_pct": -0.7419484507549701,
+   "spatial_spread_dn": 134.96317427171567,
+   "variance_dn2": 621.5574693766306,
+   "snr": 131.92229490695564
+  },
+  {
+   "exposure_ms": 3.7781249999999997,
+   "mean_dn": 3725.48235,
+   "signal_dn": 3567.3493000000003,
+   "temporal_noise_dn": 25.78495098325771,
+   "temporal_noise_raw_dn": 26.65056392264524,
+   "b_over_a_brightness_pct": 0.14179754939429579,
+   "spatial_spread_dn": 137.33136500260056,
+   "variance_dn2": 664.8636972090027,
+   "snr": 138.3500516373406
+  },
+  {
+   "exposure_ms": 4.029999999999999,
+   "mean_dn": 3894.9237,
+   "signal_dn": 3736.79065,
+   "temporal_noise_dn": 28.13968817667597,
+   "temporal_noise_raw_dn": 28.892290589359643,
+   "b_over_a_brightness_pct": -0.1723066636889481,
+   "spatial_spread_dn": 123.65992086488654,
+   "variance_dn2": 791.8420506805575,
+   "snr": 132.79431621766506
+  },
+  {
+   "exposure_ms": 4.29,
+   "mean_dn": 4013.5827,
+   "signal_dn": 3855.44965,
+   "temporal_noise_dn": 22.338822862915883,
+   "temporal_noise_raw_dn": 23.294639556773568,
+   "b_over_a_brightness_pct": 0.2898666369444136,
+   "spatial_spread_dn": 98.09072387698033,
+   "variance_dn2": 499.0230069007334,
+   "snr": 172.58965137327513
+  },
+  {
+   "exposure_ms": 4.720625,
+   "mean_dn": 4091.04605,
+   "signal_dn": 3932.913,
+   "temporal_noise_dn": 7.8418793033568885,
+   "temporal_noise_raw_dn": 7.933620570395334,
+   "b_over_a_brightness_pct": -0.01363128115297041,
+   "spatial_spread_dn": 18.478760899949435,
+   "variance_dn2": 61.49507100841712,
+   "snr": 501.526846800158
+  }
+ ],
+ "dark": {
+  "mean_dn": 158.13305,
+  "temporal_noise_dn": 4.231838168466118,
+  "temporal_noise_raw_dn": 4.234264776203775,
+  "exposure_ms": 0.008124999999999999
+ },
+ "noise_method": "std(A - B - fitted quadratic surface) / sqrt 2: a slow brightness change between A and B (source flicker) removed",
+ "linearity": {
+  "fit_points": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "slope_dn_per_ms": 955.8905523676488,
+  "offset_dn": 223.149468168661,
+  "r2": 0.999413089961951,
+  "max_dev_pct_fs": 1.308040283253639,
+  "max_dev_at_ms": 3.42875,
+  "full_scale_dn": 4095
+ },
+ "ptc": {
+  "fit_points": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "slope": 0.236288014326815,
+  "slope_sd": 0.008787374157604212,
+  "intercept_dn2": 28.498052416118473,
+  "intercept_sd": 13.707018263050848,
+  "r2": 0.9931322898335446,
+  "K_e_per_dn": 4.232123253686828,
+  "K_sd": 0.15738949187581827,
+  "read_noise_dn_fit": 5.338356714956249,
+  "read_noise_e_fit": 22.592583589841563,
+  "read_noise_dn_dark": 4.231838168466118,
+  "read_noise_e_dark": 17.909660718604933,
+  "read_noise_dn_fit_sd": 1.2838237490432658,
+  "read_noise_routes_sigma": 0.8618928784537077,
+  "read_noise_e_used": 22.592583589841563,
+  "read_noise_source": "fit intercept",
+  "variance_peak_at_ms": 4.029999999999999,
+  "departure_points": [
+   9
+  ],
+  "full_well_dn": 2735.28085,
+  "full_well_dn_sd": 202.55259999999998,
+  "full_well_e": 11576.045690649273,
+  "full_well_e_sd": 857.2275685547264,
+  "full_well_how": "variance leaves the shot-noise line between 2533 DN (2.58 ms, on the line) and 2938 DN (3.01 ms, 17 % below it)",
+  "plateau_mean_dn": 4091.04605,
+  "plateau_limit": "ADC full scale (4095): the converter clips before the well fills"
+ },
+ "snr": {
+  "peak": 102.66936772069789,
+  "peak_db": 40.22881774940079,
+  "peak_at_ms": 2.5756249999999996,
+  "peak_at_signal_dn": 2532.72825,
+  "read_shot_crossover_dn": 120.60727031504106,
+  "peak_shot_limit": 103.53172519616655,
+  "highest_mean_over_noise_any_point": 501.526846800158,
+  "highest_at_ms": 4.720625,
+  "shot_slope_measured": 0.5424861828661346,
+  "shot_slope_expected": 0.5
+ },
+ "dynamic_range": {
+  "ratio": 512.3825544172946,
+  "db": 54.19188668963081,
+  "db_range": [
+   53.52362008084651,
+   54.81239161821072
+  ],
+  "ratio_dark_read_noise": 646.3576207573733,
+  "db_dark_read_noise": 56.209457472824944
+ },
+ "qe": {
+  "inputs": {
+   "illuminance_lux": 240.0,
+   "meter": "Luxmeter_phone_app",
+   "target": "screen",
+   "reflectance": 1.0,
+   "transmission": 0.9,
+   "f_number": 2.0,
+   "efficacy_lm_per_w": 300.0,
+   "wavelength_nm": 550.0,
+   "pixel_pitch_um": 7.4,
+   "exposure_ms": 0.8612500000000001
+  },
+  "steps": {
+   "1_illuminance_lux": 240.0,
+   "2_luminance_cd_m2": 76.39437268410977,
+   "3_image_plane_lux": 13.5,
+   "4_irradiance_w_m2": 0.045,
+   "5_photon_energy_j": 3.611719740270779e-19,
+   "6_photons_per_pixel_per_s": 6822788.525156311,
+   "photons_in_exposure": 5876.126617290874,
+   "7_electrons": 3832.384823157044,
+   "8_qe": 0.6521957528757141
+  },
+  "relative_uncertainty": {
+   "illuminance (meter)": 0.25,
+   "screen: Lambertian emitter": 0.25,
+   "lens transmission": 0.05555555555555556,
+   "f-number (enters squared)": 0.1,
+   "luminous efficacy": 0.16666666666666666,
+   "effective wavelength": 0.05454545454545454,
+   "conversion gain K (fit)": 0.03718925051124348
+  },
+  "total_relative_uncertainty": 0.4125802279509071,
+  "qe": 0.6521957528757141,
+  "qe_sd": 0.26908307239007556,
+  "most_sensitive": "illuminance (meter)"
+ },
+ "datasheet": {
+  "full_well_e": 20000,
+  "dark_noise_e": 20,
+  "conv_factor_lsb_per_e": 0.2,
+  "K_e_per_dn": 5.0,
+  "dynamic_range_db": 60,
+  "pixel_pitch_um": 7.4,
+  "qe_note": "> 50 % with microlenses (\u00a72.1)",
+  "fpn_lsb": 4
+ }
+}
