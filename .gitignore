@@ -69,10 +69,11 @@ Lab8/lab8_postlab.html
 # Lab 10: PGM copies of result images (the .png and exact .npy are kept)
 Lab10/results/*.pgm
 
-# Backup: keep every built bit file, the final/Lab 10 build reports and the testbench result logs
+# Backup: keep every built bit file, each build's timing/utilization reports (not the Vivado project) and the testbench result logs
 !*.bit
 !**/bitfile/
-!final/build/
-!Lab10/build/
+!build/
+**/build/vivado/
+!tb_lab10_sim.log
 !sim.log
 !sim_*.log

@@ -1,0 +1,1114 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Sun Oct  4 20:19:30 2026
+| Host         : ECEB-4022-16 running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -file U:/ece437/SensorBoard_I2C/SensorBoard_I2C/build/post_route_timing.rpt
+| Design       : SensorBoard_Top
+| Device       : 7a75t-fgg484
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+-------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (18)
+5. checking no_input_delay (7)
+6. checking no_output_delay (13)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (18)
+-------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 18 pins that are not constrained for maximum delay due to constant clock. (MEDIUM)
+
+
+5. checking no_input_delay (7)
+------------------------------
+ There are 7 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (13)
+--------------------------------
+ There are 13 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      0.208        0.000                      0                 2558        0.070        0.000                      0                 2558        2.960        0.000                       0                  1153  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock            Waveform(ns)         Period(ns)      Frequency(MHz)
+-----            ------------         ----------      --------------
+okUH0            {0.000 4.960}        9.920           100.806         
+  mmcm0_clk0     {1.488 6.448}        9.920           100.806         
+    dnaclkdiv32  {1.488 160.208}      317.440         3.150           
+  mmcm0_clkfb    {0.000 4.960}        9.920           100.806         
+sys_clk          {0.000 2.500}        5.000           200.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock                WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----                -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+okUH0                                                                                                                                                              2.960        0.000                       0                     1  
+  mmcm0_clk0           1.809        0.000                      0                 2440        0.070        0.000                      0                 2440        3.710        0.000                       0                  1148  
+    dnaclkdiv32                                                                                                                                                  307.440        0.000                       0                     1  
+  mmcm0_clkfb                                                                                                                                                      7.765        0.000                       0                     3  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+mmcm0_clk0    okUH0               4.607        0.000                      0                   35        1.029        0.000                      0                   35  
+okUH0         mmcm0_clk0          0.208        0.000                      0                   20        1.283        0.000                      0                   20  
+dnaclkdiv32   mmcm0_clk0          3.189        0.000                      0                    1        2.998        0.000                      0                    1  
+mmcm0_clk0    dnaclkdiv32         2.556        0.000                      0                    2        0.199        0.000                      0                    2  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group         From Clock         To Clock               WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------         ----------         --------               -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+**async_default**  mmcm0_clk0         mmcm0_clk0               5.843        0.000                      0                   60        0.907        0.000                      0                   60  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  okUH0
+  To Clock:  okUH0
+
+Setup :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        2.960ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         okUH0
+Waveform(ns):       { 0.000 4.960 }
+Period(ns):         9.920
+Sources:            { okUH[0] }
+
+Check Type        Corner  Lib Pin            Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period        n/a     MMCME2_ADV/CLKIN1  n/a            1.249         9.920       8.671      MMCME2_ADV_X0Y1  frontpanel_inst/inst/okHI/mmcm0/CLKIN1
+Max Period        n/a     MMCME2_ADV/CLKIN1  n/a            100.000       9.920       90.080     MMCME2_ADV_X0Y1  frontpanel_inst/inst/okHI/mmcm0/CLKIN1
+Low Pulse Width   Slow    MMCME2_ADV/CLKIN1  n/a            2.000         4.960       2.960      MMCME2_ADV_X0Y1  frontpanel_inst/inst/okHI/mmcm0/CLKIN1
+High Pulse Width  Slow    MMCME2_ADV/CLKIN1  n/a            2.000         4.960       2.960      MMCME2_ADV_X0Y1  frontpanel_inst/inst/okHI/mmcm0/CLKIN1
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  mmcm0_clk0
+  To Clock:  mmcm0_clk0
+
+Setup :            0  Failing Endpoints,  Worst Slack        1.809ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.070ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        3.710ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             1.809ns  (required time - arrival time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/pm0/ram_1k_generate.v6.kcpsm6_rom/CLKARDCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/l62a5479e7989ce7f4d5507c695cc69cf_reg/D
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             mmcm0_clk0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            9.920ns  (mmcm0_clk0 rise@11.408ns - mmcm0_clk0 rise@1.488ns)
+  Data Path Delay:        8.063ns  (logic 3.534ns (43.832%)  route 4.529ns (56.168%))
+  Logic Levels:           5  (LUT2=1 LUT3=1 LUT5=1 LUT6=1 RAMD32=1)
+  Clock Path Skew:        -0.006ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.941ns = ( 9.467 - 11.408 ) 
+    Source Clock Delay      (SCD):    -1.310ns = ( 0.178 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    0.624ns
+  Clock Uncertainty:      0.073ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         1.037     2.525 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.233     3.758    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.069    -3.311 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.710    -1.600    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096    -1.504 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.682     0.178    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    RAMB18_X0Y25         RAMB18E1                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/pm0/ram_1k_generate.v6.kcpsm6_rom/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X0Y25         RAMB18E1 (Prop_ramb18e1_CLKARDCLK_DOADO[7])
+                                                      2.454     2.632 r  frontpanel_inst/inst/okHI/core0/core0/a0/pm0/ram_1k_generate.v6.kcpsm6_rom/DOADO[7]
+                         net (fo=23, routed)          1.121     3.753    frontpanel_inst/inst/okHI/core0/core0/a0/pc0/upper_reg_banks/ADDRA3
+    SLICE_X8Y63          RAMD32 (Prop_ramd32_RADR3_O)
+                                                      0.150     3.903 f  frontpanel_inst/inst/okHI/core0/core0/a0/pc0/upper_reg_banks/RAMA/O
+                         net (fo=3, routed)           0.993     4.895    frontpanel_inst/inst/okHI/core0/core0/a0/pc0/data_path_loop[4].output_data.sy_kk_mux_lut/I0
+    SLICE_X9Y64          LUT5 (Prop_lut5_I0_O)        0.356     5.251 f  frontpanel_inst/inst/okHI/core0/core0/a0/pc0/data_path_loop[4].output_data.sy_kk_mux_lut/LUT5/O
+                         net (fo=20, routed)          0.746     5.998    frontpanel_inst/inst/okHI/core0/core0/a0/l91f05f26d7832afb9cfdc67ea9d72301[4]
+    SLICE_X9Y64          LUT6 (Prop_lut6_I0_O)        0.326     6.324 f  frontpanel_inst/inst/okHI/core0/core0/l885bbeb94996347da66a8546671e4990[7]_i_2/O
+                         net (fo=4, routed)           0.766     7.090    frontpanel_inst/inst/okHI/core0/core0/l885bbeb94996347da66a8546671e4990[7]_i_2_n_0
+    SLICE_X12Y63         LUT3 (Prop_lut3_I2_O)        0.124     7.214 r  frontpanel_inst/inst/okHI/core0/core0/ld307737e57d50d07f937891de086bf8e_i_3/O
+                         net (fo=10, routed)          0.903     8.116    frontpanel_inst/inst/okHI/core0/core0/leeb76b405f165a9b4ab0606f3ea0b3c4[7]_i_1_n_0
+    SLICE_X7Y63          LUT2 (Prop_lut2_I1_O)        0.124     8.240 r  frontpanel_inst/inst/okHI/core0/core0/l62a5479e7989ce7f4d5507c695cc69cf_i_1/O
+                         net (fo=1, routed)           0.000     8.240    frontpanel_inst/inst/okHI/core0/core0/l62a5479e7989ce7f4d5507c695cc69cf_i_1_n_0
+    SLICE_X7Y63          FDRE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/l62a5479e7989ce7f4d5507c695cc69cf_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                     11.408    11.408 r  
+    W19                                               0.000    11.408 r  okUH[0] (IN)
+                         net (fo=0)                   0.000    11.408    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.903    12.311 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.162    13.473    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.322     6.150 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.630     7.780    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091     7.871 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.595     9.467    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X7Y63          FDRE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/l62a5479e7989ce7f4d5507c695cc69cf_reg/C
+                         clock pessimism              0.624    10.091    
+                         clock uncertainty           -0.073    10.018    
+    SLICE_X7Y63          FDRE (Setup_fdre_C_D)        0.031    10.049    frontpanel_inst/inst/okHI/core0/core0/a0/l62a5479e7989ce7f4d5507c695cc69cf_reg
+  -------------------------------------------------------------------
+                         required time                         10.049    
+                         arrival time                          -8.240    
+  -------------------------------------------------------------------
+                         slack                                  1.809    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.070ns  (arrival time - required time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/pc0/address_loop[6].pc_flop/C
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/pm0/ram_1k_generate.v6.kcpsm6_rom/ADDRARDADDR[10]
+                            (rising edge-triggered cell RAMB18E1 clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             mmcm0_clk0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (mmcm0_clk0 rise@1.488ns - mmcm0_clk0 rise@1.488ns)
+  Data Path Delay:        0.309ns  (logic 0.141ns (45.618%)  route 0.168ns (54.382%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.056ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.777ns = ( 0.711 - 1.488 ) 
+    Source Clock Delay      (SCD):    -0.580ns = ( 0.908 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    -0.254ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.265     1.753 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.440     2.193    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -2.375    -0.182 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.495     0.313    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.339 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.570     0.908    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X9Y62          FDRE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/pc0/address_loop[6].pc_flop/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X9Y62          FDRE (Prop_fdre_C_Q)         0.141     1.049 r  frontpanel_inst/inst/okHI/core0/core0/a0/pc0/address_loop[6].pc_flop/Q
+                         net (fo=3, routed)           0.168     1.217    frontpanel_inst/inst/okHI/core0/core0/a0/ld431942cac34e5a074e76137c9872d1c[6]
+    RAMB18_X0Y25         RAMB18E1                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/pm0/ram_1k_generate.v6.kcpsm6_rom/ADDRARDADDR[10]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.455     1.943 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.480     2.423    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -3.161    -0.738 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.540    -0.199    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029    -0.170 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.881     0.711    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    RAMB18_X0Y25         RAMB18E1                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/pm0/ram_1k_generate.v6.kcpsm6_rom/CLKARDCLK
+                         clock pessimism              0.254     0.965    
+    RAMB18_X0Y25         RAMB18E1 (Hold_ramb18e1_CLKARDCLK_ADDRARDADDR[10])
+                                                      0.183     1.148    frontpanel_inst/inst/okHI/core0/core0/a0/pm0/ram_1k_generate.v6.kcpsm6_rom
+  -------------------------------------------------------------------
+                         required time                         -1.148    
+                         arrival time                           1.217    
+  -------------------------------------------------------------------
+                         slack                                  0.070    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         mmcm0_clk0
+Waveform(ns):       { 1.488 6.448 }
+Period(ns):         9.920
+Sources:            { frontpanel_inst/inst/okHI/mmcm0/CLKOUT0 }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period        n/a     RAMB18E1/CLKARDCLK  n/a            2.944         9.920       6.976      RAMB18_X0Y24     frontpanel_inst/inst/okHI/core0/core0/a0/cb0/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.mem/gbm.gbmg.gbmga.ngecc.bmg/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/DEVICE_7SERIES.NO_BMM_INFO.SDP.WIDE_PRIM18.ram/CLKARDCLK
+Max Period        n/a     MMCME2_ADV/CLKOUT0  n/a            213.360       9.920       203.440    MMCME2_ADV_X0Y1  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+Low Pulse Width   Slow    RAMS64E/CLK         n/a            1.250         4.960       3.710      SLICE_X10Y63     frontpanel_inst/inst/okHI/core0/core0/a0/pc0/data_path_loop[0].medium_spm.spm_ram/HIGH/CLK
+High Pulse Width  Slow    RAMS64E/CLK         n/a            1.250         4.960       3.710      SLICE_X10Y63     frontpanel_inst/inst/okHI/core0/core0/a0/pc0/data_path_loop[0].medium_spm.spm_ram/HIGH/CLK
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  dnaclkdiv32
+  To Clock:  dnaclkdiv32
+
+Setup :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack      307.440ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         dnaclkdiv32
+Waveform(ns):       { 1.488 160.208 }
+Period(ns):         317.440
+Sources:            { frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK }
+
+Check Type  Corner  Lib Pin       Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period  n/a     DNA_PORT/CLK  n/a            10.000        317.440     307.440    DNA_PORT_X0Y0  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  mmcm0_clkfb
+  To Clock:  mmcm0_clkfb
+
+Setup :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        7.765ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         mmcm0_clkfb
+Waveform(ns):       { 0.000 4.960 }
+Period(ns):         9.920
+Sources:            { frontpanel_inst/inst/okHI/mmcm0/CLKFBOUT }
+
+Check Type  Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period  n/a     BUFG/I              n/a            2.155         9.920       7.765      BUFGCTRL_X0Y1    frontpanel_inst/inst/okHI/mmcm0fb_bufg/I
+Max Period  n/a     MMCME2_ADV/CLKFBIN  n/a            100.000       9.920       90.080     MMCME2_ADV_X0Y1  frontpanel_inst/inst/okHI/mmcm0/CLKFBIN
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  mmcm0_clk0
+  To Clock:  okUH0
+
+Setup :            0  Failing Endpoints,  Worst Slack        4.607ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        1.029ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             4.607ns  (required time - arrival time)
+  Source:                 frontpanel_inst/inst/okHI/iob_regs[14].regvalid/C
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            okUHU[14]
+                            (output port clocked by okUH0  {rise@0.000ns fall@4.960ns period=9.920ns})
+  Path Group:             okUH0
+  Path Type:              Max at Slow Process Corner
+  Requirement:            8.432ns  (okUH0 rise@9.920ns - mmcm0_clk0 rise@1.488ns)
+  Data Path Delay:        2.916ns  (logic 2.915ns (99.966%)  route 0.001ns (0.034%))
+  Logic Levels:           1  (OBUFT=1)
+  Output Delay:           2.000ns
+  Clock Path Skew:        1.263ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.000ns = ( 9.920 - 9.920 ) 
+    Source Clock Delay      (SCD):    -1.263ns = ( 0.225 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.171ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.098ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         1.037     2.525 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.233     3.758    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.069    -3.311 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.710    -1.600    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096    -1.504 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.730     0.225    frontpanel_inst/inst/okHI/okClk
+    OLOGIC_X0Y97         FDRE                                         r  frontpanel_inst/inst/okHI/iob_regs[14].regvalid/C
+  -------------------------------------------------------------------    -------------------
+    OLOGIC_X0Y97         FDRE (Prop_fdre_C_Q)         0.552     0.777 r  frontpanel_inst/inst/okHI/iob_regs[14].regvalid/Q
+                         net (fo=1, routed)           0.001     0.778    frontpanel_inst/inst/okHI/iob_regs[14].iobf0/T
+    R22                  OBUFT (TriStatD_obuft_T_O)
+                                                      2.363     3.141 r  frontpanel_inst/inst/okHI/iob_regs[14].iobf0/OBUFT/O
+                         net (fo=1, unset)            0.000     3.141    okUHU[14]
+    R22                                                               r  okUHU[14] (INOUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock okUH0 rise edge)      9.920     9.920 r  
+                         clock pessimism              0.000     9.920    
+                         clock uncertainty           -0.171     9.749    
+                         output delay                -2.000     7.749    
+  -------------------------------------------------------------------
+                         required time                          7.749    
+                         arrival time                          -3.141    
+  -------------------------------------------------------------------
+                         slack                                  4.607    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             1.029ns  (arrival time - required time)
+  Source:                 frontpanel_inst/inst/okHI/iob_regs[25].regvalid/C
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            okUHU[25]
+                            (output port clocked by okUH0  {rise@0.000ns fall@4.960ns period=9.920ns})
+  Path Group:             okUH0
+  Path Type:              Min at Fast Process Corner
+  Requirement:            -1.488ns  (okUH0 rise@0.000ns - mmcm0_clk0 rise@1.488ns)
+  Data Path Delay:        0.768ns  (logic 0.767ns (99.870%)  route 0.001ns (0.130%))
+  Logic Levels:           1  (OBUFT=1)
+  Output Delay:           -0.500ns
+  Clock Path Skew:        0.556ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.000ns
+    Source Clock Delay      (SCD):    -0.556ns = ( 0.932 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    -0.000ns
+  Clock Uncertainty:      0.171ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.098ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.265     1.753 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.440     2.193    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -2.375    -0.182 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.495     0.313    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.339 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.594     0.932    frontpanel_inst/inst/okHI/okClk
+    OLOGIC_X0Y59         FDRE                                         r  frontpanel_inst/inst/okHI/iob_regs[25].regvalid/C
+  -------------------------------------------------------------------    -------------------
+    OLOGIC_X0Y59         FDRE (Prop_fdre_C_Q)         0.192     1.124 f  frontpanel_inst/inst/okHI/iob_regs[25].regvalid/Q
+                         net (fo=1, routed)           0.001     1.125    frontpanel_inst/inst/okHI/iob_regs[25].iobf0/T
+    T18                  OBUFT (TriStatE_obuft_T_O)
+                                                      0.575     1.700 r  frontpanel_inst/inst/okHI/iob_regs[25].iobf0/OBUFT/O
+                         net (fo=1, unset)            0.000     1.700    okUHU[25]
+    T18                                                               r  okUHU[25] (INOUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock okUH0 rise edge)      0.000     0.000 r  
+                         clock pessimism              0.000     0.000    
+                         clock uncertainty            0.171     0.171    
+                         output delay                 0.500     0.671    
+  -------------------------------------------------------------------
+                         required time                         -0.671    
+                         arrival time                           1.700    
+  -------------------------------------------------------------------
+                         slack                                  1.029    
+
+
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  okUH0
+  To Clock:  mmcm0_clk0
+
+Setup :            0  Failing Endpoints,  Worst Slack        0.208ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        1.283ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.208ns  (required time - arrival time)
+  Source:                 okUHU[0]
+                            (input port clocked by okUH0  {rise@0.000ns fall@4.960ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/iob_regs[0].regin0/D
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             mmcm0_clk0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            11.408ns  (mmcm0_clk0 rise@11.408ns - okUH0 rise@0.000ns)
+  Data Path Delay:        1.051ns  (logic 1.051ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           1  (IBUF=1)
+  Input Delay:            8.000ns
+  Clock Path Skew:        -1.967ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.967ns = ( -0.479 - 1.488 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.171ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.098ns
+  Timing Exception:       MultiCycle Path   Setup -end   2
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock okUH0 rise edge)      0.000     0.000 r  
+                         input delay                  8.000     8.000    
+    AB22                                              0.000     8.000 r  okUHU[0] (INOUT)
+                         net (fo=1, unset)            0.000     8.000    frontpanel_inst/inst/okHI/iob_regs[0].iobf0/IO
+    AB22                 IBUF (Prop_ibuf_I_O)         1.051     9.051 r  frontpanel_inst/inst/okHI/iob_regs[0].iobf0/IBUF/O
+                         net (fo=1, routed)           0.000     9.051    frontpanel_inst/inst/okHI/iobf0_o_0
+    ILOGIC_X0Y79         FDRE                                         r  frontpanel_inst/inst/okHI/iob_regs[0].regin0/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                     11.408    11.408 r  
+    W19                                               0.000    11.408 r  okUH[0] (IN)
+                         net (fo=0)                   0.000    11.408    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.903    12.311 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.162    13.473    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.322     6.150 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.630     7.780    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091     7.871 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.570     9.441    frontpanel_inst/inst/okHI/okClk
+    ILOGIC_X0Y79         FDRE                                         r  frontpanel_inst/inst/okHI/iob_regs[0].regin0/C
+                         clock pessimism              0.000     9.441    
+                         clock uncertainty           -0.171     9.270    
+    ILOGIC_X0Y79         FDRE (Setup_fdre_C_D)       -0.011     9.259    frontpanel_inst/inst/okHI/iob_regs[0].regin0
+  -------------------------------------------------------------------
+                         required time                          9.259    
+                         arrival time                          -9.051    
+  -------------------------------------------------------------------
+                         slack                                  0.208    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             1.283ns  (arrival time - required time)
+  Source:                 okUHU[9]
+                            (input port clocked by okUH0  {rise@0.000ns fall@4.960ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/iob_regs[9].regin0/D
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             mmcm0_clk0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            1.488ns  (mmcm0_clk0 rise@11.408ns - okUH0 rise@9.920ns)
+  Data Path Delay:        0.219ns  (logic 0.219ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           1  (IBUF=1)
+  Input Delay:            2.000ns
+  Clock Path Skew:        -0.791ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.791ns = ( 0.697 - 1.488 ) 
+    Source Clock Delay      (SCD):    0.000ns = ( 9.920 - 9.920 ) 
+    Clock Pessimism Removal (CPR):    -0.000ns
+  Clock Uncertainty:      0.171ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.098ns
+  Timing Exception:       MultiCycle Path   Setup -end   2
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock okUH0 rise edge)      9.920     9.920 r  
+                         input delay                  2.000    11.920    
+    P19                                               0.000    11.920 r  okUHU[9] (INOUT)
+                         net (fo=1, unset)            0.000    11.920    frontpanel_inst/inst/okHI/iob_regs[9].iobf0/IO
+    P19                  IBUF (Prop_ibuf_I_O)         0.219    12.139 r  frontpanel_inst/inst/okHI/iob_regs[9].iobf0/IBUF/O
+                         net (fo=1, routed)           0.000    12.139    frontpanel_inst/inst/okHI/iobf0_o_9
+    ILOGIC_X0Y90         FDRE                                         r  frontpanel_inst/inst/okHI/iob_regs[9].regin0/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                     11.408    11.408 r  
+    W19                                               0.000    11.408 r  okUH[0] (IN)
+                         net (fo=0)                   0.000    11.408    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.455    11.863 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.480    12.343    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -3.161     9.182 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.540     9.721    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     9.750 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.867    10.617    frontpanel_inst/inst/okHI/okClk
+    ILOGIC_X0Y90         FDRE                                         r  frontpanel_inst/inst/okHI/iob_regs[9].regin0/C
+                         clock pessimism              0.000    10.617    
+                         clock uncertainty            0.171    10.788    
+    ILOGIC_X0Y90         FDRE (Hold_fdre_C_D)         0.068    10.856    frontpanel_inst/inst/okHI/iob_regs[9].regin0
+  -------------------------------------------------------------------
+                         required time                        -10.856    
+                         arrival time                          12.139    
+  -------------------------------------------------------------------
+                         slack                                  1.283    
+
+
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  dnaclkdiv32
+  To Clock:  mmcm0_clk0
+
+Setup :            0  Failing Endpoints,  Worst Slack        3.189ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        2.998ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             3.189ns  (required time - arrival time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK
+                            (rising edge-triggered cell DNA_PORT clocked by dnaclkdiv32  {rise@1.488ns fall@160.208ns period=317.440ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]/D
+                            (rising edge-triggered cell FDCE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             mmcm0_clk0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            9.920ns  (mmcm0_clk0 rise@11.408ns - dnaclkdiv32 rise@1.488ns)
+  Data Path Delay:        5.095ns  (logic 3.214ns (63.082%)  route 1.881ns (36.918%))
+  Logic Levels:           0  
+  Clock Path Skew:        -1.532ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -2.025ns = ( 9.383 - 11.408 ) 
+    Source Clock Delay      (SCD):    0.051ns = ( 1.539 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    0.544ns
+  Clock Uncertainty:      0.073ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dnaclkdiv32 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         1.037     2.525 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.233     3.758    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.069    -3.311 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.710    -1.600    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096    -1.504 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.626     0.122    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X14Y73         FDPE (Prop_fdpe_C_Q)         0.518     0.640 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/lc4da648cb12eeeb24e4d199c1195ed93_reg[4]/Q
+                         net (fo=5, routed)           0.899     1.539    frontpanel_inst/inst/okHI/core0/core0/a0/d0/l380f95c05ffaf9f64e84defb5d30e949
+    DNA_PORT_X0Y0        DNA_PORT                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK
+  -------------------------------------------------------------------    -------------------
+    DNA_PORT_X0Y0        DNA_PORT (Prop_dna_port_CLK_DOUT)
+                                                      3.214     4.753 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/DOUT
+                         net (fo=1, routed)           1.881     6.634    frontpanel_inst/inst/okHI/core0/core0/a0/d0/l8076d38236291f11e4e55f86212b07bb
+    SLICE_X12Y68         FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                     11.408    11.408 r  
+    W19                                               0.000    11.408 r  okUH[0] (IN)
+                         net (fo=0)                   0.000    11.408    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.903    12.311 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.162    13.473    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.322     6.150 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.630     7.780    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091     7.871 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.511     9.383    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X12Y68         FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]/C
+                         clock pessimism              0.544     9.927    
+                         clock uncertainty           -0.073     9.854    
+    SLICE_X12Y68         FDCE (Setup_fdce_C_D)       -0.031     9.823    frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]
+  -------------------------------------------------------------------
+                         required time                          9.823    
+                         arrival time                          -6.634    
+  -------------------------------------------------------------------
+                         slack                                  3.189    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             2.998ns  (arrival time - required time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK
+                            (rising edge-triggered cell DNA_PORT clocked by dnaclkdiv32  {rise@1.488ns fall@160.208ns period=317.440ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]/D
+                            (rising edge-triggered cell FDCE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             mmcm0_clk0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (mmcm0_clk0 rise@1.488ns - dnaclkdiv32 rise@1.488ns)
+  Data Path Delay:        2.684ns  (logic 1.862ns (69.375%)  route 0.822ns (30.625%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.373ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.823ns = ( 0.665 - 1.488 ) 
+    Source Clock Delay      (SCD):    0.058ns = ( 1.546 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    -0.509ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dnaclkdiv32 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.265     1.753 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.440     2.193    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -2.375    -0.182 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.495     0.313    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.339 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.561     0.899    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X14Y73         FDPE (Prop_fdpe_C_Q)         0.164     1.063 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/lc4da648cb12eeeb24e4d199c1195ed93_reg[4]/Q
+                         net (fo=5, routed)           0.483     1.546    frontpanel_inst/inst/okHI/core0/core0/a0/d0/l380f95c05ffaf9f64e84defb5d30e949
+    DNA_PORT_X0Y0        DNA_PORT                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK
+  -------------------------------------------------------------------    -------------------
+    DNA_PORT_X0Y0        DNA_PORT (Prop_dna_port_CLK_DOUT)
+                                                      1.862     3.408 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/DOUT
+                         net (fo=1, routed)           0.822     4.230    frontpanel_inst/inst/okHI/core0/core0/a0/d0/l8076d38236291f11e4e55f86212b07bb
+    SLICE_X12Y68         FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.455     1.943 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.480     2.423    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -3.161    -0.738 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.540    -0.199    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029    -0.170 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.835     0.665    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X12Y68         FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]/C
+                         clock pessimism              0.509     1.173    
+    SLICE_X12Y68         FDCE (Hold_fdce_C_D)         0.059     1.232    frontpanel_inst/inst/okHI/core0/core0/a0/d0/le5e2e6110dd7478b8ed0143f21b04d30_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -1.232    
+                         arrival time                           4.230    
+  -------------------------------------------------------------------
+                         slack                                  2.998    
+
+
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  mmcm0_clk0
+  To Clock:  dnaclkdiv32
+
+Setup :            0  Failing Endpoints,  Worst Slack        2.556ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.199ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             2.556ns  (required time - arrival time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/d0/lec61d789983ad94d0f1db17087e3c034_reg/C
+                            (rising edge-triggered cell FDCE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/READ
+                            (rising edge-triggered cell DNA_PORT clocked by dnaclkdiv32  {rise@1.488ns fall@160.208ns period=317.440ns})
+  Path Group:             dnaclkdiv32
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            9.920ns  (dnaclkdiv32 rise@318.928ns - mmcm0_clk0 rise@309.008ns)
+  Data Path Delay:        3.036ns  (logic 0.456ns (15.020%)  route 2.580ns (84.980%))
+  Logic Levels:           0  
+  Clock Path Skew:        1.101ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -0.811ns = ( 318.117 - 318.928 ) 
+    Source Clock Delay      (SCD):    -1.368ns = ( 307.640 - 309.008 ) 
+    Clock Pessimism Removal (CPR):    0.544ns
+  Clock Uncertainty:      0.073ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                    309.008   309.008 r  
+    W19                                               0.000   309.008 r  okUH[0] (IN)
+                         net (fo=0)                   0.000   309.008    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         1.037   310.045 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.233   311.278    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.069   304.209 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.710   305.920    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096   306.016 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.624   307.640    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X15Y75         FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/lec61d789983ad94d0f1db17087e3c034_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X15Y75         FDCE (Prop_fdce_C_Q)         0.456   308.096 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/lec61d789983ad94d0f1db17087e3c034_reg/Q
+                         net (fo=2, routed)           2.580   310.676    frontpanel_inst/inst/okHI/core0/core0/a0/d0/lec61d789983ad94d0f1db17087e3c034
+    DNA_PORT_X0Y0        DNA_PORT                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/READ
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dnaclkdiv32 rise edge)
+                                                    318.928   318.928 r  
+    W19                                               0.000   318.928 r  okUH[0] (IN)
+                         net (fo=0)                   0.000   318.928    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.903   319.831 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.162   320.993    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.322   313.670 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.630   315.300    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091   315.391 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.506   316.898    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X14Y73         FDPE (Prop_fdpe_C_Q)         0.418   317.316 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/lc4da648cb12eeeb24e4d199c1195ed93_reg[4]/Q
+                         net (fo=5, routed)           0.801   318.117    frontpanel_inst/inst/okHI/core0/core0/a0/d0/l380f95c05ffaf9f64e84defb5d30e949
+    DNA_PORT_X0Y0        DNA_PORT                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK
+                         clock pessimism              0.544   318.661    
+                         clock uncertainty           -0.073   318.588    
+    DNA_PORT_X0Y0        DNA_PORT (Setup_dna_port_CLK_READ)
+                                                     -5.356   313.232    frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0
+  -------------------------------------------------------------------
+                         required time                        313.232    
+                         arrival time                        -310.676    
+  -------------------------------------------------------------------
+                         slack                                  2.556    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.199ns  (arrival time - required time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/d0/ldacb858842bc61590e084bcd54c8e356_reg/C
+                            (rising edge-triggered cell FDCE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/SHIFT
+                            (rising edge-triggered cell DNA_PORT clocked by dnaclkdiv32  {rise@1.488ns fall@160.208ns period=317.440ns})
+  Path Group:             dnaclkdiv32
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (dnaclkdiv32 rise@1.488ns - mmcm0_clk0 rise@1.488ns)
+  Data Path Delay:        1.145ns  (logic 0.128ns (11.175%)  route 1.017ns (88.825%))
+  Logic Levels:           0  
+  Clock Path Skew:        1.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.097ns = ( 1.391 - 1.488 ) 
+    Source Clock Delay      (SCD):    -0.589ns = ( 0.899 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    -0.509ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.265     1.753 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.440     2.193    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -2.375    -0.182 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.495     0.313    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.339 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.561     0.899    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X15Y73         FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/ldacb858842bc61590e084bcd54c8e356_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X15Y73         FDCE (Prop_fdce_C_Q)         0.128     1.027 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/ldacb858842bc61590e084bcd54c8e356_reg/Q
+                         net (fo=2, routed)           1.017     2.045    frontpanel_inst/inst/okHI/core0/core0/a0/d0/ldacb858842bc61590e084bcd54c8e356
+    DNA_PORT_X0Y0        DNA_PORT                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/SHIFT
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dnaclkdiv32 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.455     1.943 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.480     2.423    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -3.161    -0.738 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.540    -0.199    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029    -0.170 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.829     0.659    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X14Y73         FDPE (Prop_fdpe_C_Q)         0.204     0.863 r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/lc4da648cb12eeeb24e4d199c1195ed93_reg[4]/Q
+                         net (fo=5, routed)           0.528     1.391    frontpanel_inst/inst/okHI/core0/core0/a0/d0/l380f95c05ffaf9f64e84defb5d30e949
+    DNA_PORT_X0Y0        DNA_PORT                                     r  frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0/CLK
+                         clock pessimism              0.509     1.899    
+    DNA_PORT_X0Y0        DNA_PORT (Hold_dna_port_CLK_SHIFT)
+                                                     -0.054     1.845    frontpanel_inst/inst/okHI/core0/core0/a0/d0/dna0
+  -------------------------------------------------------------------
+                         required time                         -1.845    
+                         arrival time                           2.045    
+  -------------------------------------------------------------------
+                         slack                                  0.199    
+
+
+
+
+
+---------------------------------------------------------------------------------------------------
+Path Group:  **async_default**
+From Clock:  mmcm0_clk0
+  To Clock:  mmcm0_clk0
+
+Setup :            0  Failing Endpoints,  Worst Slack        5.843ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.907ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             5.843ns  (required time - arrival time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5_reg/C
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/l9ca09c625f64b90bed25f2b6c26f6e53_reg[0]/CLR
+                            (recovery check against rising-edge clock mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            9.920ns  (mmcm0_clk0 rise@11.408ns - mmcm0_clk0 rise@1.488ns)
+  Data Path Delay:        3.373ns  (logic 0.664ns (19.688%)  route 2.709ns (80.312%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        -0.022ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.946ns = ( 9.462 - 11.408 ) 
+    Source Clock Delay      (SCD):    -1.283ns = ( 0.205 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    0.641ns
+  Clock Uncertainty:      0.073ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.128ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         1.037     2.525 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.233     3.758    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.069    -3.311 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.710    -1.600    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096    -1.504 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.709     0.205    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X6Y70          FDRE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X6Y70          FDRE (Prop_fdre_C_Q)         0.518     0.723 f  frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5_reg/Q
+                         net (fo=1, routed)           0.661     1.384    frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5
+    SLICE_X6Y70          LUT2 (Prop_lut2_I1_O)        0.146     1.530 f  frontpanel_inst/inst/okHI/core0/core0/l9ca09c625f64b90bed25f2b6c26f6e53[3]_i_2/O
+                         net (fo=60, routed)          2.048     3.578    frontpanel_inst/inst/okHI/core0/core0/a0/lc12c7095b9bc056c60880aeb6055afb1
+    SLICE_X4Y68          FDCE                                         f  frontpanel_inst/inst/okHI/core0/core0/a0/l9ca09c625f64b90bed25f2b6c26f6e53_reg[0]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                     11.408    11.408 r  
+    W19                                               0.000    11.408 r  okUH[0] (IN)
+                         net (fo=0)                   0.000    11.408    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.903    12.311 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           1.162    13.473    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.322     6.150 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           1.630     7.780    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091     7.871 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        1.590     9.462    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X4Y68          FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/l9ca09c625f64b90bed25f2b6c26f6e53_reg[0]/C
+                         clock pessimism              0.641    10.103    
+                         clock uncertainty           -0.073    10.030    
+    SLICE_X4Y68          FDCE (Recov_fdce_C_CLR)     -0.609     9.421    frontpanel_inst/inst/okHI/core0/core0/a0/l9ca09c625f64b90bed25f2b6c26f6e53_reg[0]
+  -------------------------------------------------------------------
+                         required time                          9.421    
+                         arrival time                          -3.578    
+  -------------------------------------------------------------------
+                         slack                                  5.843    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.907ns  (arrival time - required time)
+  Source:                 frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5_reg/C
+                            (rising edge-triggered cell FDRE clocked by mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Destination:            frontpanel_inst/inst/okHI/core0/core0/a0/l0c94b19b36beba84283b1c1a65aa73f3_reg[24]/CLR
+                            (removal check against rising-edge clock mmcm0_clk0  {rise@1.488ns fall@6.448ns period=9.920ns})
+  Path Group:             **async_default**
+  Path Type:              Removal (Min at Fast Process Corner)
+  Requirement:            0.000ns  (mmcm0_clk0 rise@1.488ns - mmcm0_clk0 rise@1.488ns)
+  Data Path Delay:        0.787ns  (logic 0.208ns (26.416%)  route 0.579ns (73.584%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.038ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.794ns = ( 0.694 - 1.488 ) 
+    Source Clock Delay      (SCD):    -0.558ns = ( 0.930 - 1.488 ) 
+    Clock Pessimism Removal (CPR):    -0.275ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.265     1.753 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.440     2.193    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -2.375    -0.182 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.495     0.313    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.339 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.592     0.930    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X6Y70          FDRE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X6Y70          FDRE (Prop_fdre_C_Q)         0.164     1.094 f  frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5_reg/Q
+                         net (fo=1, routed)           0.223     1.317    frontpanel_inst/inst/okHI/core0/core0/a0/lc6c6ff624aff6ea81df719a632099fd5
+    SLICE_X6Y70          LUT2 (Prop_lut2_I1_O)        0.044     1.361 f  frontpanel_inst/inst/okHI/core0/core0/l9ca09c625f64b90bed25f2b6c26f6e53[3]_i_2/O
+                         net (fo=60, routed)          0.356     1.718    frontpanel_inst/inst/okHI/core0/core0/a0/lc12c7095b9bc056c60880aeb6055afb1
+    SLICE_X1Y70          FDCE                                         f  frontpanel_inst/inst/okHI/core0/core0/a0/l0c94b19b36beba84283b1c1a65aa73f3_reg[24]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock mmcm0_clk0 rise edge)
+                                                      1.488     1.488 r  
+    W19                                               0.000     1.488 r  okUH[0] (IN)
+                         net (fo=0)                   0.000     1.488    frontpanel_inst/inst/okHI/okUH[0]
+    W19                  IBUF (Prop_ibuf_I_O)         0.455     1.943 r  frontpanel_inst/inst/okHI/hi_clk_bufg/O
+                         net (fo=1, routed)           0.480     2.423    frontpanel_inst/inst/okHI/okUH0_ibufg
+    MMCME2_ADV_X0Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -3.161    -0.738 r  frontpanel_inst/inst/okHI/mmcm0/CLKOUT0
+                         net (fo=1, routed)           0.540    -0.199    frontpanel_inst/inst/okHI/mmcm0_clk0
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029    -0.170 r  frontpanel_inst/inst/okHI/mmcm0_bufg/O
+                         net (fo=1146, routed)        0.864     0.694    frontpanel_inst/inst/okHI/core0/core0/lec70dee01afd7ab45446d779af5292ff
+    SLICE_X1Y70          FDCE                                         r  frontpanel_inst/inst/okHI/core0/core0/a0/l0c94b19b36beba84283b1c1a65aa73f3_reg[24]/C
+                         clock pessimism              0.275     0.968    
+    SLICE_X1Y70          FDCE (Remov_fdce_C_CLR)     -0.158     0.810    frontpanel_inst/inst/okHI/core0/core0/a0/l0c94b19b36beba84283b1c1a65aa73f3_reg[24]
+  -------------------------------------------------------------------
+                         required time                         -0.810    
+                         arrival time                           1.718    
+  -------------------------------------------------------------------
+                         slack                                  0.907    
+
+
+
+
+

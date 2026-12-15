@@ -17,3 +17,7 @@ sim/*.pb
 sim/webtalk*
 # OS
 .DS_Store
+
+# Backup: keep the build reports and bit file, not the Vivado project
+!build/
+build/vivado/

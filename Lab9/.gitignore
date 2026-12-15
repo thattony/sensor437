@@ -9,3 +9,7 @@ sim/tb_lab9.vcd
 __pycache__/
 *.pyc
 .Xil/
+
+# Backup: keep the build reports and bit file, not the Vivado project
+!build/
+build/vivado/
